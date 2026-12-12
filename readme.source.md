@@ -127,11 +127,11 @@
 
 ### Professional Journey
 
-**Edgar Bruney Castañeda** is an engineer at **IBM's CIO Organization** in **Zapopan, Jalisco, Mexico**, working at the intersection of **agentic AI** and **cloud architecture**. A GitHub member since **2013**, he turns research-grade AI into production systems: multi-agent pipelines with **BeeAI**, **CrewAI** and **LangGraph**, deployed as REST APIs with async jobs and live SSE streaming, with verify-and-retry orchestration loops.
+**Edgar Bruney Castañeda** is an engineer at **IBM's CIO Organization** in **Zapopan, Jalisco, Mexico**, working at the intersection of **agentic AI** and **cloud architecture**. A GitHub member since **2013**, he turns research-grade AI into production systems: multi-agent pipelines with **BeeAI**, **CrewAI**, and **LangGraph**, deployed as REST APIs with async jobs and live SSE streaming.
 
-His open-source work centers on quantum computing and autonomous agents. He built the **Quantum Lab Agent System** — a five-agent A2A network orchestrated by a central Lab Agent, powered by **IBM Granite 4.2 8B** via Ollama — with circuit visualization, live backend dashboards, a public project website on GitHub Pages (launched Nov 17, 2026), and QAOA Max-Cut experiments on real IBM Quantum hardware (`ibm_marrakesh`). He also published **[quantum-and-cybersecurity](https://github.com/BrUn3y/quantum-and-cybersecurity)**, an interactive workshop on quantum foundations, post-quantum cryptography and real-QPU Bell states.
+His open-source work centers on quantum computing, decentralized applications, and autonomous agents. In December 2026, he built **[Onto](https://github.com/BrUn3y/onto)** — an AI-powered local services platform created for the **Deskathon** competition that streamlines provider quotes and brief drafting using Google ADK and Gemini on Vertex AI. Beyond that, his **Quantum Lab Agent System** orchestrates a five-agent A2A network powered by **IBM Granite 4.2 8B** via Ollama on real IBM Quantum hardware (`ibm_marrakesh`).
 
-He co-organizes **Quantum Guild GDL** and the **[Qiskit Fall Fest Guadalajara 2026](https://quantum-guild-gdl.github.io/qiskit_fall_fest_gdl/)**, a free two-day community quantum festival held **October 28–29, 2026**, streamed online in Spanish. The event site now shows a 60-photo gallery and the Day 1 and Day 2 recordings (Day 2 Part 2 added Nov 25).
+He co-organizes **Quantum Guild GDL** and the **[Qiskit Fall Fest Guadalajara 2026](https://quantum-guild-gdl.github.io/qiskit_fall_fest_gdl/)**, a free two-day community quantum festival held **October 28–29, 2026**, streamed online in Spanish. He also contributes extensively to open-source, including upstream fixes to **Qiskit** and active participation in sandbox runtimes like **DAM**.
 
 ### Technical Expertise
 
@@ -141,14 +141,15 @@ Edgar holds multiple industry certifications:
 - **Hybrid Cloud Microservices Architect**
 
 His comprehensive technical stack includes:
-- **AI/ML Frameworks:** BeeAI, CrewAI, LangGraph, Mellea (generative programming), AgentStack SDK, Harness SDK, Strands Agents SDK, A2A protocol, IBM Granite 4.2 8B (Ollama)
-- **Cloud Platforms:** IBM Cloud, AWS, multi-cloud architecture design and implementation
+- **AI/ML Frameworks:** Google Agent Development Kit (ADK), Google Gen AI SDK, Gemini on Google Cloud Vertex AI, BeeAI, CrewAI, LangGraph, Mellea (generative programming), AgentStack SDK, Harness SDK, Strands Agents SDK, A2A protocol, IBM Granite 4.2 8B (Ollama)
+- **Cloud Platforms:** IBM Cloud, AWS, Google Cloud Platform (GCP - Compute Engine, Cloud Run, Secret Manager, IAM, Artifact Registry), multi-cloud architecture design and implementation
 - **Quantum Computing:** Qiskit, QASM 2.0/3.0, QAOA, VQE, Grover, Shor, Deutsch-Jozsa, QFT algorithms; Post-Quantum Cryptography (PQC) standards and migration; real-hardware execution on IBM Quantum; upstream contributor to Qiskit/qiskit-ibm-runtime (PRs #3426 and #3425 merged) and qiskit-addon-sqd (Sample-based Quantum Diagonalization); Agent Stack Canvas for circuit and topology visualization; hybrid quantum-classical multi-agent systems; Microsoft QDK (Q#, resource estimator, Quantum Katas) — upstream contributor via PR #3899 (notebook dependency completion coverage, Q# language service, open)
-- **Integration Technologies:** REST API design, Docker containerization, Slack integration (Socket Mode), Strava API, Google Fit API, Huawei Health API, CLI-Hub public catalog (CLI-Anything, 72,541⭐)
-- **Specializations:** Multi-agent pipelines with A2A, verify-and-retry orchestration, async jobs with live SSE streaming, enterprise AI deployment, Kubernetes agent sandboxing (DAM), IBM Consulting Advantage agent enablement, voice automation with Gemini Live, and remote terminal access (xTerm Remote Mode), and event-site engineering
+- **Integration Technologies:** REST API design, Docker containerization, SQLite, Playwright, Vite, Deska Panel SDK, Slack integration (Socket Mode), Strava API, Google Fit API, Huawei Health API, CLI-Hub public catalog (CLI-Anything, 72,541⭐)
+- **Specializations:** Multi-agent pipelines with A2A, verify-and-retry orchestration, async jobs with live SSE streaming, enterprise AI deployment, Kubernetes agent sandboxing (DAM), IBM Consulting Advantage agent enablement, voice automation with Gemini Live, remote terminal access (xTerm Remote Mode), event-site engineering, and Deskathon agent workspaces
 
 ### Featured Projects
 
+- **[Onto](https://github.com/BrUn3y/onto)** — AI-powered local services platform (launched Dec 11, 2026) built for the Deskathon competition. It lets homeowners find local providers and compare solar, plumbing, or web design quotes. Features a framework-free frontend built with Vite, local quote workflows on FastAPI and SQLite, and an opt-in Gemini model (Vertex AI) via Google ADK to prepare briefs. Includes **Onto — Cotizaciones**, a standalone offline community panel built with the Deska SDK.
 - **[xTerm](https://github.com/BrUn3y/xTerm)** — Desktop terminal (launched Nov 23, 2026) built with Electron, React and TypeScript: split panes, file explorer with click-to-open/edit in `vi` ([PR #26](https://github.com/BrUn3y/xTerm/pull/26), merged Dec 1), adaptive HARNESS panel showing live coding-agent activity and models (OpenCode, Antigravity, Gemini CLI, with a DUAL AI view for split panes), foreground SSH sidebar and file drag and drop. Latest: **v0.9.0** (Dec 1, 2026) adds the selectable **Monolith** visual theme (Original or Monolith, light/dark independently) alongside v0.8.0 and v0.7.0 harness-card upgrades; beta **Remote Mode** (v0.6.0) lets you check a running terminal or answer a coding agent from your phone via a single-use QR and Cloudflare tunnel. macOS arm64 DMG/ZIP and Linux AppImage, with a [product website](https://brun3y.github.io/xTerm/) relaunched Dec 8 ([PR #32](https://github.com/BrUn3y/xTerm/pull/32)) that leads with real v0.9.0 previews, a replayable local-only Remote Mode demo and mobile-friendly layouts.
 - **[Qiskit Lab — DAM Starter Kit](https://github.com/BrUn3y/qiskit_lab)** — Qiskit SDK workspace for circuit development, local simulation, QAOA Max-Cut and IBM Quantum hardware jobs via `SamplerV2`. Latest: **v0.4.1** (Dec 1, 2026) keeps IBM Runtime 0.52.1 submission compatibility, improves DAM discovery and onboarding, and ships the project website (restyled Dec 8 to match DAM); v0.4.0 (Nov 11) added native CHSH experiments, durable results and bundled official Qiskit Agent Skills. ([dam-starter-kits PR #18](https://github.com/dam-agents/dam-starter-kits/pull/18) merged Nov 18, 2026, so the kit is in the DAM starter-kit catalog); four documentation PRs are open: [#41](https://github.com/BrUn3y/qiskit_lab/pull/41) (contributor guide and roadmap), [#45](https://github.com/BrUn3y/qiskit_lab/pull/45) (verified built-in experiments), [#47](https://github.com/BrUn3y/qiskit_lab/pull/47) (safe IBM Quantum submission and job recovery) and [#48](https://github.com/BrUn3y/qiskit_lab/pull/48) (tailored review checks)
 - **[YT Vertical Mode](https://github.com/BrUn3y/yt-vertical-mode)** — Chrome and Dia extension that reframes YouTube videos for a portrait monitor with adjustable crop and framing. Latest: **v1.1.0** (Nov 13, 2026).
@@ -174,7 +175,7 @@ His comprehensive technical stack includes:
 
 - Co-organizer of **Quantum Guild GDL** and **Qiskit Fall Fest Guadalajara 2026** (Oct 28–29, 2026).
 - Writes on **[Medium](https://medium.com/@brun3y)** about AI agents, athletic performance data and cloud tooling.
-- Open-source contributor across 81 public repositories.
+- Open-source contributor across 86 public repositories.
 
 When stepping away from the screen, Edgar pursues his passion for **running** (actively training for a sub-21 minute 5K, tracking and analyzing every session with Python and AI tools) and enjoys **heavy music**. His application of AI technology to personal fitness optimization reflects his commitment to applying technology to personal growth.
 
@@ -266,5 +267,5 @@ I write on [Medium](https://medium.com/@brun3y) about AI agents, athletic perfor
 ---
 
 <div align="center">
-<sub>ℹ️ Profile information collected and updated by AI assistant on December 11, 2026</sub>
+<sub>ℹ️ Profile information collected and updated by AI assistant on December 12, 2026</sub>
 </div>
