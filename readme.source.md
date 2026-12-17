@@ -147,7 +147,7 @@ His comprehensive technical stack includes:
 - **Integration Technologies:** REST API design, Docker containerization, SQLite, Playwright, Vite, Deska Panel SDK, Slack integration (Socket Mode), Strava API, Google Fit API, Huawei Health API, CLI-Hub public catalog (CLI-Anything, 73,925⭐)
 - **Specializations:** Multi-agent pipelines with A2A, verify-and-retry orchestration, async jobs with live SSE streaming, enterprise AI deployment, Kubernetes agent sandboxing (DAM), IBM Consulting Advantage agent enablement, voice automation with Gemini Live, remote terminal access (xTerm Remote Mode), event-site engineering, and Deskathon agent workspaces
 
-### Featured Projects
+### My Projects
 
 - **[Onto](https://github.com/BrUn3y/onto)** — AI-powered local services platform (v0.1.0 Deskathon preview released Dec 12, 2026) built for the Deskathon competition. It turns a conversation into an editable project brief and lets homeowners compare quotes by price, timing, warranty and exclusions, with a connected residential-solar demo for Guadalajara and Zapopan (fictional providers) plus guided examples for plumbing, web design, cleaning and painting; WhatsApp drafts are reviewed and sent manually. Features a framework-free frontend built with Vite, local quote workflows on FastAPI and SQLite, and an opt-in Gemini model (Vertex AI) via Google ADK to prepare briefs. Includes **Onto — Cotizaciones**, a standalone offline community panel built with the Deska SDK (source in the repo, not yet on the Deska Marketplace).
 - **[xTerm](https://github.com/BrUn3y/xTerm)** — Desktop terminal (launched Nov 23, 2026) built with Electron, React and TypeScript: up to four split panes per tab, file explorer with click-to-open/edit in `vi` ([PR #26](https://github.com/BrUn3y/xTerm/pull/26), merged Dec 1), adaptive HARNESS panel showing live coding-agent activity and models (OpenCode, Antigravity, Gemini CLI, with a DUAL AI view for split panes), foreground SSH sidebar and file drag and drop. Latest: **v0.11.0** (Dec 15, 2026) adds opt-in **Discord Rich Presence** (xTerm logo, elapsed time and a count of actively working agents; no terminal output, paths or project names are shared); v0.10.0 (Dec 15) added up to four panes per tab, every pane in the sidebar and a running-agent counter in the status bar; v0.9.0 (Dec 1) introduced the selectable **Monolith** visual theme; beta **Remote Mode** (v0.6.0) lets you check a running terminal or answer a coding agent from your phone via a single-use QR and Cloudflare tunnel. macOS arm64 DMG/ZIP and Linux AppImage, with a [product website](https://brun3y.github.io/xTerm/) relaunched Dec 8 ([PR #32](https://github.com/BrUn3y/xTerm/pull/32)) that leads with real release previews, a replayable local-only Remote Mode demo and mobile-friendly layouts, and gained an English user guide on Dec 15 ([PR #38](https://github.com/BrUn3y/xTerm/pull/38)).
@@ -167,9 +167,22 @@ His comprehensive technical stack includes:
 - **[Strava Agent](https://github.com/BrUn3y/Strava_Agent)** — Conversational AI over the Strava API (BeeAI + AgentStack).
 - **X Trends Agent** — Same trend-analysis agent in three frameworks: [BeeAI](https://github.com/BrUn3y/x_trends_agent_BeeAI) · [CrewAI](https://github.com/BrUn3y/x_trends_agent_CrewAI) · [LangGraph](https://github.com/BrUn3y/x_trends_agent_LangGraph).
 - **[skills-ai-week](https://github.com/BrUn3y/skills-ai-week)** — Visual guide (in Spanish) on AI agent skills across Claude Code, Codex and IBM Bob.
-- **Upstream contributions** — Merged: Qiskit/qiskit-ibm-runtime [PR #3426](https://github.com/Qiskit/qiskit-ibm-runtime/pull/3426) (Session/Batch timestamps), dam-agents/dam [PR #4287](https://github.com/dam-agents/dam/pull/4287) and [PR #4285](https://github.com/dam-agents/dam/pull/4285) (Hacktoberfest UI fixes), Mellea [PR #1676](https://github.com/generative-computing/mellea/pull/1676), hyperframes [PR #3930](https://github.com/heygen-com/hyperframes/pull/3930) (IBM Bob runtime), qiskit-ibm-runtime [PR #3425](https://github.com/Qiskit/qiskit-ibm-runtime/pull/3425) (reject NaN angles in `rzz` validation, Nov 26, 2026). Merged: ANFAIA/QUMO [PR #123](https://github.com/ANFAIA/QUMO/pull/123) (Quantum Platform-reported QPU usage in hardware results, Dec 8, 2026). Merged: Microsoft QDK [PR #3899](https://github.com/microsoft/qdk/pull/3899) (notebook dependency completion coverage, Dec 15, 2026). Open: Omnigent [PR #8902](https://github.com/omnigent-ai/omnigent/pull/8902) (IBM Bob native TUI integration), CLI-Anything [PR #529](https://github.com/HKUDS/CLI-Anything/pull/529) (adds IBM Bob Shell to the CLI-Hub catalog; review requested Nov 19, still open with one comment). NASA Earthdata Search [PR #2099](https://github.com/nasa/earthdata-search/pull/2099) was closed; [issue #2098](https://github.com/nasa/earthdata-search/issues/2098) was closed on Dec 10, 2026 after maintainers confirmed the affected access method has been removed from Earthdata Search.
-- **[NASA OpenMCT](https://github.com/BrUn3y/openmct)** — Fork with a fix for stale tooltip path requests (issue #6989).
 - **[nxnative](https://github.com/BrUn3y/nxnative)** / **[rea](https://github.com/BrUn3y/rea)** — Forks exploring systems engineering: Switch-to-iOS translation and agent-driven reverse engineering. New forks: [leonida](https://github.com/BrUn3y/leonida) (static recompilation to bring GTA VI to PC) and [xcx-recomp](https://github.com/BrUn3y/xcx-recomp) (Xenoblade Chronicles X to native Windows x86-64).
+
+### Open Source Contributions
+
+Quick list of projects where I have contributed upstream:
+
+- **[Qiskit/qiskit-ibm-runtime](https://github.com/Qiskit/qiskit-ibm-runtime)** — [#3426](https://github.com/Qiskit/qiskit-ibm-runtime/pull/3426) Session/Batch timestamps and [#3425](https://github.com/Qiskit/qiskit-ibm-runtime/pull/3425) NaN angle validation in `rzz` (both merged).
+- **[Qiskit/qiskit-addon-sqd](https://github.com/Qiskit/qiskit-addon-sqd)** — Sample-based Quantum Diagonalization contributions.
+- **[dam-agents/dam](https://github.com/dam-agents/dam)** — [#4287](https://github.com/dam-agents/dam/pull/4287) and [#4285](https://github.com/dam-agents/dam/pull/4285) Hacktoberfest UI fixes; [dam-starter-kits #18](https://github.com/dam-agents/dam-starter-kits/pull/18) adds Qiskit Lab to the starter-kit catalog (all merged).
+- **[Microsoft QDK](https://github.com/microsoft/qdk)** — [#3899](https://github.com/microsoft/qdk/pull/3899) notebook dependency completion coverage (merged Dec 15, 2026).
+- **[Mellea](https://github.com/generative-computing/mellea)** — [#1676](https://github.com/generative-computing/mellea/pull/1676) (merged).
+- **[hyperframes](https://github.com/heygen-com/hyperframes)** — [#3930](https://github.com/heygen-com/hyperframes/pull/3930) IBM Bob runtime (merged).
+- **[ANFAIA/QUMO](https://github.com/ANFAIA/QUMO)** — [#123](https://github.com/ANFAIA/QUMO/pull/123) Quantum Platform-reported QPU usage in hardware results (merged Dec 8, 2026).
+- **[Omnigent](https://github.com/omnigent-ai/omnigent)** — [#8902](https://github.com/omnigent-ai/omnigent/pull/8902) IBM Bob native TUI integration (open).
+- **[CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — [#529](https://github.com/HKUDS/CLI-Anything/pull/529) adds IBM Bob Shell to the CLI-Hub catalog (open).
+- **[NASA OpenMCT](https://github.com/BrUn3y/openmct)** / **[Earthdata Search](https://github.com/nasa/earthdata-search)** — Fix for stale tooltip path requests (issue #6989); Earthdata [PR #2099](https://github.com/nasa/earthdata-search/pull/2099) closed after maintainers removed the affected access method.
 
 ### Beyond Code
 
@@ -193,7 +206,7 @@ When stepping away from the screen, Edgar pursues his passion for **running** (a
 
 ---
 
-### Open Source
+### More Projects
 
 - **[Remote Bob](https://github.com/BrUn3y/remote_bob)** (formerly IBM Bob Shell Harness; 26⭐, 5 forks) — Dockerized harness running IBM Bob Shell 2.0.5 headless in unrestricted mode, exposed over REST API with async jobs, live SSE streaming, Slack file attachments, and cancellable jobs (`DELETE /jobs/{id}`). Latest: **v1.0.4** (November 9, 2026).
 - **[Strava Agent](https://github.com/BrUn3y/Strava_Agent)** (5⭐) — Advanced conversational AI system built with BeeAI framework and AgentStack SDK that analyzes athletic performance directly from the Strava API.
