@@ -1,76 +1,31 @@
-<svg width="400" height="280" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="prGradient10K" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#fc4c02;stop-opacity:0.15" />
-      <stop offset="100%" style="stop-color:#fc4c02;stop-opacity:0.05" />
-    </linearGradient>
-    
-    <filter id="glow10K">
-      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-  </defs>
-  
-  <!-- Background -->
-  <rect width="400" height="280" fill="#0a0a0a" rx="12"/>
-  <rect width="400" height="280" fill="url(#prGradient10K)" rx="12"/>
-  <rect width="400" height="280" fill="none" stroke="#1a1a1a" stroke-width="2" rx="12"/>
-  
-  <!-- Title -->
-  <text x="200.0" y="35" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle" filter="url(#glow10K)">
-    🏆 10K PERSONAL RECORDS
-  </text>
-  
-  <line x1="30" y1="50" x2="370" y2="50" stroke="#1a1a1a" stroke-width="1"/>
-  
-  <!-- PR #1 -->
-  <circle cx="50" cy="80" r="18" fill="#FFD700" opacity="0.2"/>
-  <text x="50" y="86" font-family="'Segoe UI', Arial, sans-serif" font-size="18" text-anchor="middle">
-    🥇
-  </text>
-  
-  <text x="85" y="72" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#fc4c02">
-    43:51
-  </text>
-  <text x="85" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#888888">
-    4:23 /km • Dec 17, 2023
-  </text>
-  <!-- PR #2 -->
-  <circle cx="50" cy="140" r="18" fill="#C0C0C0" opacity="0.2"/>
-  <text x="50" y="146" font-family="'Segoe UI', Arial, sans-serif" font-size="18" text-anchor="middle">
-    🥈
-  </text>
-  
-  <text x="85" y="132" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#fc4c02">
-    46:58
-  </text>
-  <text x="85" y="150" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#888888">
-    4:39 /km • May 11, 2025
-  </text>
-  <text x="85" y="164" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="#888888">
-    ❤️ 159 bpm avg
-  </text>
-  <!-- PR #3 -->
-  <circle cx="50" cy="200" r="18" fill="#CD7F32" opacity="0.2"/>
-  <text x="50" y="206" font-family="'Segoe UI', Arial, sans-serif" font-size="18" text-anchor="middle">
-    🥉
-  </text>
-  
-  <text x="85" y="192" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#fc4c02">
-    47:46
-  </text>
-  <text x="85" y="210" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#888888">
-    4:44 /km • Oct 16, 2026
-  </text>
-  <text x="85" y="224" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="#888888">
-    ❤️ 178 bpm avg
-  </text>
-  
-  <!-- Footer -->
-  <text x="200.0" y="265" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="#888888" text-anchor="middle" letter-spacing="1">
-    POWERED BY STRAVA
-  </text>
+<svg width="400" height="342" viewBox="0 0 400 342" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="10K Personal Records. Data from Strava." font-family="ui-monospace, Menlo, Consolas, monospace">
+  <path d="M.5.5H380L399.5 20v321.5H.5Z" fill="#141618" stroke="#424a53"/>
+  <path d="M1 34h398" stroke="#424a53"/>
+  <path d="M16 34V6h174l11 11v17Z" fill="#1b1f23" stroke="#424a53"/>
+  <path d="M16 6h174" stroke="#ecf1f5" stroke-width="2"/>
+  <path d="m27 16 4 4-4 4m8 0h5" fill="none" stroke="#b4bfca" stroke-width="1.5"/>
+  <text x="49" y="24" font-size="13" fill="#ecf1f5" font-weight="700">PR_10K.LOG</text>
+  <text x="380" y="24" font-size="13" fill="#ff865a" font-weight="700" text-anchor="end">STRAVA</text>
+  <text x="24" y="66" font-size="25" fill="#ecf1f5" font-weight="700">10K Personal Records</text>
+  <text x="24" y="88" font-size="14" fill="#b4bfca">FASTEST PUBLIC RUNS</text>
+  <path d="M24 103h352" stroke="#424a53"/>
+  <rect x="24" y="116" width="34" height="28" fill="#1b1f23" stroke="#424a53"/>
+  <text x="31" y="135" font-size="17" fill="#ff865a" font-weight="700">01</text>
+  <text x="72" y="126" font-size="20" fill="#ecf1f5" font-weight="700">43:51</text>
+  <text x="72" y="146" font-size="16" fill="#b4bfca">4:23 /km  |  Dec 17, 2023</text>
+  <path d="M24 168h352" stroke="#424a53"/>
+  <rect x="24" y="181" width="34" height="28" fill="#1b1f23" stroke="#424a53"/>
+  <text x="31" y="200" font-size="17" fill="#b4bfca" font-weight="700">02</text>
+  <text x="72" y="191" font-size="20" fill="#ecf1f5" font-weight="700">46:58</text>
+  <text x="72" y="211" font-size="16" fill="#b4bfca">4:39 /km  |  May 11, 2025</text>
+  <text x="72" y="227" font-size="14" fill="#b4bfca">AVG HR: 159 bpm</text>
+  <path d="M24 233h352" stroke="#424a53"/>
+  <rect x="24" y="246" width="34" height="28" fill="#1b1f23" stroke="#424a53"/>
+  <text x="31" y="265" font-size="17" fill="#b4bfca" font-weight="700">03</text>
+  <text x="72" y="256" font-size="20" fill="#ecf1f5" font-weight="700">47:46</text>
+  <text x="72" y="276" font-size="16" fill="#b4bfca">4:44 /km  |  Oct 16, 2026</text>
+  <text x="72" y="292" font-size="14" fill="#b4bfca">AVG HR: 178 bpm</text>
+  <path d="M1 310h398" stroke="#424a53"/>
+  <text x="24" y="331" font-size="13" fill="#b4bfca">03 RECORDS</text>
+  <text x="380" y="331" font-size="13" fill="#b4bfca" text-anchor="end">SOURCE: STRAVA</text>
 </svg>

@@ -9,6 +9,7 @@ import requests
 from datetime import datetime
 from pathlib import Path
 
+from strava_log_style import record_panel
 from update_strava_widget import iter_public_activities
 
 def refresh_strava_token():
@@ -110,121 +111,30 @@ def get_strava_prs(access_token):
     return prs
 
 def generate_pr_svg(distance_name, runs):
-    """Generate SVG widget for a specific distance PR"""
-    
-    # SVG dimensions
-    width = 400
-    height = 280
-    
-    # Colors matching DarkOrbs theme
-    bg_color = "#0a0a0a"
-    border_color = "#1a1a1a"
-    text_primary = "#ffffff"
-    text_secondary = "#888888"
-    accent_color = "#fc4c02"  # Strava orange
-    gold = "#FFD700"
-    silver = "#C0C0C0"
-    bronze = "#CD7F32"
-    
-    svg = f'''<svg width="{width}" height="{height}" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="prGradient{distance_name}" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:{accent_color};stop-opacity:0.15" />
-      <stop offset="100%" style="stop-color:{accent_color};stop-opacity:0.05" />
-    </linearGradient>
-    
-    <filter id="glow{distance_name}">
-      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-  </defs>
-  
-  <!-- Background -->
-  <rect width="{width}" height="{height}" fill="{bg_color}" rx="12"/>
-  <rect width="{width}" height="{height}" fill="url(#prGradient{distance_name})" rx="12"/>
-  <rect width="{width}" height="{height}" fill="none" stroke="{border_color}" stroke-width="2" rx="12"/>
-  
-  <!-- Title -->
-  <text x="{width/2}" y="35" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="{text_primary}" text-anchor="middle" filter="url(#glow{distance_name})">
-    🏆 {distance_name} PERSONAL RECORDS
-  </text>
-  
-  <line x1="30" y1="50" x2="{width-30}" y2="50" stroke="{border_color}" stroke-width="1"/>
-  
-'''
-    
-    if not runs:
-        svg += f'''  <text x="{width/2}" y="{height/2}" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="{text_secondary}" text-anchor="middle">
-    No {distance_name} runs found
-  </text>
-'''
-    else:
-        medals = [gold, silver, bronze]
-        medal_icons = ["🥇", "🥈", "🥉"]
-        
-        y_start = 80
-        run_height = 60
-        
-        for i, run in enumerate(runs):
-            y = y_start + (i * run_height)
-            medal_color = medals[i] if i < len(medals) else text_secondary
-            medal_icon = medal_icons[i] if i < len(medal_icons) else "🏃"
-            
-            # Time - format differently for 21K (show hours)
-            total_seconds = run['time']
-            if distance_name == '21K' and total_seconds >= 3600:
-                hours = total_seconds // 3600
-                minutes = (total_seconds % 3600) // 60
-                seconds = total_seconds % 60
-                time_str = f"{int(hours)}h {int(minutes):02d}m {int(seconds):02d}s"
-            elif distance_name == '21K':
-                minutes = total_seconds // 60
-                seconds = total_seconds % 60
-                time_str = f"{int(minutes)}m {int(seconds):02d}s"
-            else:
-                minutes = total_seconds // 60
-                seconds = total_seconds % 60
-                time_str = f"{int(minutes)}:{int(seconds):02d}"
-            
-            # Pace
-            pace_min = int(run['pace'])
-            pace_sec = int((run['pace'] - pace_min) * 60)
-            pace_str = f"{pace_min}:{pace_sec:02d}"
-            
-            # Date
-            date_str = run['date'].strftime('%b %d, %Y')
-            
-            svg += f'''  <!-- PR #{i+1} -->
-  <circle cx="50" cy="{y}" r="18" fill="{medal_color}" opacity="0.2"/>
-  <text x="50" y="{y+6}" font-family="'Segoe UI', Arial, sans-serif" font-size="18" text-anchor="middle">
-    {medal_icon}
-  </text>
-  
-  <text x="85" y="{y-8}" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="{accent_color}">
-    {time_str}
-  </text>
-  <text x="85" y="{y+10}" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="{text_secondary}">
-    {pace_str} /km • {date_str}
-  </text>
-'''
-            
-            if run['avg_hr']:
-                svg += f'''  <text x="85" y="{y+24}" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="{text_secondary}">
-    ❤️ {int(run['avg_hr'])} bpm avg
-  </text>
-'''
-    
-    svg += f'''  
-  <!-- Footer -->
-  <text x="{width/2}" y="{height-15}" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="{text_secondary}" text-anchor="middle" letter-spacing="1">
-    POWERED BY STRAVA
-  </text>
-</svg>'''
-    
-    return svg
+    """Format public run metrics for the Monolith record panel."""
+    records = []
+    for run in runs:
+        total_seconds = int(run['time'])
+        minutes, seconds = divmod(total_seconds, 60)
+        if distance_name == '21K' and minutes >= 60:
+            hours, minutes = divmod(minutes, 60)
+            time = f'{hours}h {minutes:02d}m {seconds:02d}s'
+        elif distance_name == '21K':
+            time = f'{minutes}m {seconds:02d}s'
+        else:
+            time = f'{minutes}:{seconds:02d}'
+
+        pace_minutes = int(run['pace'])
+        pace_seconds = int((run['pace'] - pace_minutes) * 60)
+        records.append({
+            'time': time,
+            'pace': f'{pace_minutes}:{pace_seconds:02d} /km',
+            'date': run['date'].strftime('%b %d, %Y'),
+            'hr': f"{int(run['avg_hr'])} bpm" if run['avg_hr'] else '',
+        })
+
+    return record_panel(distance_name, records)
+
 
 def main():
     print("🚀 Strava PR Widget Generator\n")

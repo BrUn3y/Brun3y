@@ -13,6 +13,8 @@ from pathlib import Path
 from xml.etree import ElementTree
 from xml.sax.saxutils import escape
 
+from strava_log_style import ACCENT, INK, LINE, MUTED, PANEL, footer, panel, text
+
 
 def load_strava_tokens():
     """Load Strava tokens from env vars or fallback to local JSON file.
@@ -197,111 +199,31 @@ def get_strava_activities():
 
 
 def generate_strava_svg(activities):
-    """Generate SVG widget with Strava activities"""
-
-    # SVG dimensions
+    """Render the activity log without changing the public website's SVG data contract."""
     width = 1200
-    height = 350
+    height = 171 + 57 * len(activities)
+    svg = panel(width, height, 'FITNESS.LOG', 'Personal Fitness Log', 'RECENT PUBLIC ACTIVITIES / NEWEST FIRST')
+    svg += f'  <defs><clipPath id="activity-column"><rect x="24" y="134" width="456" height="{height-166}"/></clipPath></defs>\n'
+    svg += f'  <rect x="1" y="102" width="1198" height="32" fill="{PANEL}"/>\n'
+    for position, label in ((24, 'ACTIVITY / DATE'), (500, 'MOVING TIME'), (650, 'AVG HR'), (800, 'CALORIES'), (1000, 'DISTANCE')):
+        svg += text(position, 123, label, size=15, color=MUTED, bold=True)
 
-    # Colors matching DarkOrbs theme
-    bg_color = "#0a0a0a"
-    border_color = "#1a1a1a"
-    text_primary = "#ffffff"
-    text_secondary = "#888888"
-    accent_color = "#fc4c02"  # Strava orange
+    for index, activity in enumerate(activities):
+        row_y = 158 + index * 57
+        svg += f'  <path d="M1 {row_y-24}h1198" stroke="{LINE}"/>\n'
+        name = activity['name']
+        if len(name) > 38:
+            name = name[:35] + '...'
+        kind = {'Run': 'RUN', 'Walk': 'WALK', 'Ride': 'RIDE'}.get(activity['type'], 'WORKOUT')
+        svg += f'  <text x="24" y="{row_y}" font-size="15.5" font-weight="700" fill="{INK}" clip-path="url(#activity-column)"><tspan fill="{ACCENT}">[{kind}]</tspan> {escape(name)}</text>\n'
+        svg += text(24, row_y+18, activity['date'], size=15, color=MUTED)
+        svg += text(500, row_y, activity['time'], size=20)
+        svg += text(650, row_y, activity['hr'], size=20)
+        calories = activity['calories']
+        svg += text(800, row_y, f'{calories} kcal' if calories != 'N/A' else 'N/A', size=20)
+        svg += text(1000, row_y, activity['distance'] or '—', size=20)
 
-    svg = f'''<svg width="{width}" height="{height}" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="stravaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:{accent_color};stop-opacity:0.1" />
-      <stop offset="100%" style="stop-color:{accent_color};stop-opacity:0.05" />
-    </linearGradient>
-
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-  </defs>
-
-  <!-- Background -->
-  <rect width="{width}" height="{height}" fill="{bg_color}" rx="12"/>
-  <rect width="{width}" height="{height}" fill="url(#stravaGradient)" rx="12"/>
-  <rect width="{width}" height="{height}" fill="none" stroke="{border_color}" stroke-width="2" rx="12"/>
-
-  <!-- Title -->
-  <text x="24" y="40" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="{text_primary}" filter="url(#glow)">
-    RECENT STRAVA ACTIVITIES
-  </text>
-
-  <!-- Activities -->
-'''
-
-    y_start = 80
-    activity_height = 45
-
-    for i, activity in enumerate(activities):
-        y = y_start + (i * activity_height)
-
-        # Activity name (truncate if too long)
-        name = activity['name'][:35] + "..." if len(activity['name']) > 35 else activity['name']
-
-        # Activity type prefix
-        type_prefix = "[RUN]" if activity['type'] == "Run" else "[WALK]" if activity['type'] == "Walk" else "[RIDE]" if activity['type'] == "Ride" else "[WORKOUT]"
-
-        svg += f'''  <!-- Activity {i+1} -->
-  <text x="24" y="{y}" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="{text_primary}">
-    <tspan fill="{accent_color}">{type_prefix}</tspan> {escape(name)}
-  </text>
-  <text x="24" y="{y+18}" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="{text_secondary}">
-    {activity['date']}
-  </text>
-
-  <!-- Stats -->
-  <text x="500" y="{y}" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="{accent_color}">
-    {activity['time']}
-  </text>
-  <text x="500" y="{y+18}" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="{text_secondary}">
-    Time
-  </text>
-
-  <text x="650" y="{y}" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="{accent_color}">
-    {activity['hr']}
-  </text>
-  <text x="650" y="{y+18}" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="{text_secondary}">
-    HR
-  </text>
-
-  <text x="800" y="{y}" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="{accent_color}">
-    {activity['calories']} kcal
-  </text>
-  <text x="800" y="{y+18}" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="{text_secondary}">
-    Calories
-  </text>
-'''
-
-        # Show distance only for Run/Walk
-        if activity['distance']:
-            svg += f'''  <text x="1000" y="{y}" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="{accent_color}">
-    {activity['distance']}
-  </text>
-  <text x="1000" y="{y+18}" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="{text_secondary}">
-    Distance
-  </text>
-'''
-
-        svg += '''
-'''
-
-    svg += f'''  <!-- Footer -->
-  <text x="{width/2}" y="{height-15}" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="{text_secondary}" text-anchor="middle" letter-spacing="2">
-    POWERED BY STRAVA API
-  </text>
-</svg>'''
-
-    return svg
+    return svg + footer(width, height, f'{len(activities):02d} ENTRIES')
 
 
 def main():
