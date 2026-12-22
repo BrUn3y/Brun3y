@@ -1,4 +1,4 @@
-[![Edgar Bruney — Monolith profile and Personal System Logs: Strava activities and 5K, 10K, and 21K records, plus daily steps from Google Health for the last 10 completed days](https://raw.githubusercontent.com/BrUn3y/Brun3y/master/assets/profile-monolith.svg?v=google-health-steps)](./assets/profile-monolith.svg)
+[![Edgar Bruney — Monolith profile and Personal System Logs: Strava activities and 5K, 10K, and 21K records, plus daily steps from Google Health for the last 10 completed days](https://raw.githubusercontent.com/BrUn3y/Brun3y/refs/heads/master/assets/profile-monolith.svg?v=monolith-health-live)](./assets/profile-monolith.svg)
 
 ***
 
