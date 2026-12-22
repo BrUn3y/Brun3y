@@ -3,7 +3,12 @@ name: Update Profile
 on:
   schedule:
     - cron: "23 5 * * 0" # weekly, Sundays 05:23 UTC
-  workflow_dispatch: # allow manual runs from the Actions tab
+  workflow_dispatch:
+    inputs:
+      strava_only:
+        description: Refresh only the Strava widgets
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -11,6 +16,7 @@ permissions:
 jobs:
   # Generate a contribution-graph snake from *your own* activity
   snake:
+    if: ${{ !inputs.strava_only }}
     runs-on: ubuntu-latest
     steps:
       - uses: Platane/snk@v3
@@ -27,6 +33,7 @@ jobs:
 
   # Rebuild the Medium article cards from the latest RSS feed
   medium-cards:
+    if: ${{ !inputs.strava_only }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -59,12 +66,13 @@ jobs:
           STRAVA_REFRESH_TOKEN: ${{ secrets.STRAVA_REFRESH_TOKEN }}
         run: |
           cd profile-repo
+          umask 077
           # Force token refresh to get valid access_token
-          RESPONSE=$(curl -s -X POST https://www.strava.com/oauth/token \
-            -d client_id="$STRAVA_CLIENT_ID" \
-            -d client_secret="$STRAVA_CLIENT_SECRET" \
-            -d refresh_token="$STRAVA_REFRESH_TOKEN" \
-            -d grant_type=refresh_token)
+          RESPONSE=$(curl --fail --silent --show-error --max-time 30 https://www.strava.com/oauth/token \
+            --data-urlencode client_id="$STRAVA_CLIENT_ID" \
+            --data-urlencode client_secret="$STRAVA_CLIENT_SECRET" \
+            --data-urlencode refresh_token="$STRAVA_REFRESH_TOKEN" \
+            --data-urlencode grant_type=refresh_token)
           
           ACCESS_TOKEN=$(echo "$RESPONSE" | python3 -c "import sys, json; print(json.load(sys.stdin)['access_token'])")
           EXPIRES_AT=$(echo "$RESPONSE" | python3 -c "import sys, json; print(json.load(sys.stdin)['expires_at'])")
@@ -83,11 +91,9 @@ jobs:
           cd profile-repo
           pip install requests
           python update_strava_widget.py
-          python update_strava_activities.py
           python update_strava_prs.py
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add readme.source.md
           if [ -f assets/strava-widget.svg ]; then git add assets/strava-widget.svg; fi
           if [ -f assets/strava-pr-5k.svg ]; then git add assets/strava-pr-5k.svg; fi
           if [ -f assets/strava-pr-10k.svg ]; then git add assets/strava-pr-10k.svg; fi

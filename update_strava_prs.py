@@ -9,6 +9,8 @@ import requests
 from datetime import datetime
 from pathlib import Path
 
+from update_strava_widget import iter_public_activities
+
 def refresh_strava_token():
     """Refresh Strava access token if expired"""
     strava_tokens_path = Path(__file__).parent / 'strava_tokens.json'
@@ -65,35 +67,10 @@ def refresh_strava_token():
 
 def get_strava_prs(access_token):
     """Get PRs for 5K, 10K, and 21K distances"""
-    headers = {'Authorization': f'Bearer {access_token}'}
-    
-    # Fetch all running activities
-    all_runs = []
-    page = 1
-    
-    print("🏃 Fetching all running activities from Strava...")
-    
-    while True:
-        response = requests.get(
-            'https://www.strava.com/api/v3/athlete/activities',
-            headers=headers,
-            params={'per_page': 200, 'page': page}
-        )
-        
-        if response.status_code != 200:
-            print(f"❌ Error fetching activities: {response.status_code}")
-            break
-        
-        activities = response.json()
-        if not activities:
-            break
-        
-        runs = [a for a in activities if a['type'] == 'Run']
-        all_runs.extend(runs)
-        page += 1
-        
-        if len(activities) < 200:
-            break
+    all_runs = [
+        activity for activity in iter_public_activities(access_token)
+        if activity.get('type') == 'Run'
+    ]
     
     print(f"✅ Fetched {len(all_runs)} running activities")
     
@@ -255,8 +232,7 @@ def main():
     # Get access token
     access_token = refresh_strava_token()
     if not access_token:
-        print("\n❌ Could not get valid access token")
-        return
+        raise SystemExit("Could not get a valid Strava access token.")
     
     # Get PRs
     prs = get_strava_prs(access_token)

@@ -7,8 +7,11 @@ Creates an SVG widget with the last 6 Strava activities
 import json
 import os
 import requests
+from collections.abc import Iterator
 from datetime import datetime
 from pathlib import Path
+from xml.etree import ElementTree
+from xml.sax.saxutils import escape
 
 
 def load_strava_tokens():
@@ -93,8 +96,29 @@ def refresh_strava_token():
         return None
 
 
+def iter_public_activities(access_token: str) -> Iterator[dict]:
+    """Yield activities explicitly marked public, newest first."""
+    headers = {"Authorization": f"Bearer {access_token}"}
+    page = 1
+    while True:
+        response = requests.get(
+            "https://www.strava.com/api/v3/athlete/activities",
+            headers=headers,
+            params={"per_page": 200, "page": page},
+            timeout=20,
+        )
+        response.raise_for_status()
+        activities = response.json()
+        for activity in activities:
+            if activity.get("visibility") == "everyone" and not activity.get("private"):
+                yield activity
+        if len(activities) < 200:
+            return
+        page += 1
+
+
 def get_strava_activities():
-    """Get last 6 activities from Strava"""
+    """Get the latest six public activities from Strava."""
     access_token = refresh_strava_token()
 
     if not access_token:
@@ -103,31 +127,16 @@ def get_strava_activities():
 
     try:
         headers = {"Authorization": f"Bearer {access_token}"}
-        params = {"per_page": 6}
-
-        print("🏃 Fetching last 6 Strava activities...")
-        response = requests.get(
-            "https://www.strava.com/api/v3/athlete/activities",
-            headers=headers,
-            params=params
-        )
-
-        if response.status_code != 200:
-            print(f"❌ Error fetching Strava activities: {response.status_code}")
-            return []
-
-        activities = response.json()
-        print(f"✅ Fetched {len(activities)} activities")
 
         formatted_activities = []
-        for activity in activities:
+        for activity in iter_public_activities(access_token):
             activity_id = activity.get('id')
 
             # Fetch detailed activity to get calories
-            print(f"  Fetching details for activity {activity_id}...")
             detailed_response = requests.get(
                 f"https://www.strava.com/api/v3/activities/{activity_id}",
-                headers=headers
+                headers=headers,
+                timeout=20,
             )
 
             if detailed_response.status_code == 200:
@@ -154,7 +163,7 @@ def get_strava_activities():
             date_str = ""
             if start_date:
                 dt = datetime.fromisoformat(start_date.replace('Z', '+00:00'))
-                date_str = dt.strftime('%b %d')
+                date_str = dt.strftime('%b %d, %Y')
 
             # Heart rate
             avg_hr = activity.get('average_heartrate', 0)
@@ -177,6 +186,8 @@ def get_strava_activities():
                 'hr': hr_str,
                 'calories': calories_str
             })
+            if len(formatted_activities) == 6:
+                break
 
         return formatted_activities
 
@@ -242,7 +253,7 @@ def generate_strava_svg(activities):
 
         svg += f'''  <!-- Activity {i+1} -->
   <text x="24" y="{y}" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="{text_primary}">
-    <tspan fill="{accent_color}">{type_prefix}</tspan> {name}
+    <tspan fill="{accent_color}">{type_prefix}</tspan> {escape(name)}
   </text>
   <text x="24" y="{y+18}" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="{text_secondary}">
     {activity['date']}
@@ -300,16 +311,13 @@ def main():
     activities = get_strava_activities()
 
     if not activities:
-        print("\n❌ Could not fetch Strava activities")
-        return
+        raise SystemExit("Could not fetch public Strava activities; leaving the widget unchanged.")
 
-    # Show activities
-    print("\n📊 Activities fetched:")
-    for i, activity in enumerate(activities, 1):
-        print(f"  {i}. {activity['name']} - {activity['distance']} km - {activity['date']}")
+    print(f"\nFetched {len(activities)} public activities.")
 
     # Generate SVG
     svg_content = generate_strava_svg(activities)
+    ElementTree.fromstring(svg_content)
 
     # Save SVG
     svg_path = Path(__file__).parent / 'assets' / 'strava-widget.svg'
