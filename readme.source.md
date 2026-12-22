@@ -1,4 +1,4 @@
-![Edgar Bruney — Agentic AI Engineer, Cloud Architect, and Quantum Explorer](./assets/profile-header-monolith.svg)
+[![Edgar Bruney — Monolith profile and personal fitness log with recent public activities and 5K, 10K, and 21K records from Strava](https://raw.githubusercontent.com/BrUn3y/Brun3y/refs/heads/master/assets/profile-monolith.svg)](./assets/profile-monolith.svg)
 
 ---
 
@@ -143,26 +143,6 @@ I write on [Medium](https://medium.com/@brun3y) about AI agents, athletic perfor
 <div align="center">
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=brun3y&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
-
-</div>
-
----
-
-### Personal Fitness Log
-
-All activity and record data in this section comes from **Strava**. The log shows my latest public sessions, newest first.
-
-<a href="./assets/strava-widget.svg"><img src="https://raw.githubusercontent.com/BrUn3y/Brun3y/refs/heads/master/assets/strava-widget.svg?v=monolith-1" alt="Recent Strava activities: workout, date, moving time, average heart rate, calories, and distance when available" width="100%" /></a>
-
-#### Running records · 5K / 10K / 21K
-
-Best moving times grouped by distance from my public Strava runs.
-
-<div align="center">
-
-<a href="./assets/strava-pr-5k.svg"><img src="https://raw.githubusercontent.com/BrUn3y/Brun3y/refs/heads/master/assets/strava-pr-5k.svg?v=monolith-1" alt="5K running records from Strava" width="32%" /></a>
-<a href="./assets/strava-pr-10k.svg"><img src="https://raw.githubusercontent.com/BrUn3y/Brun3y/refs/heads/master/assets/strava-pr-10k.svg?v=monolith-1" alt="10K running records from Strava" width="32%" /></a>
-<a href="./assets/strava-pr-21k.svg"><img src="https://raw.githubusercontent.com/BrUn3y/Brun3y/refs/heads/master/assets/strava-pr-21k.svg?v=monolith-1" alt="21K running records from Strava" width="32%" /></a>
 
 </div>
 

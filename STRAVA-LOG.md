@@ -1,6 +1,6 @@
 # Prompt para el agente que actualiza Strava
 
-> Actualiza **Personal Fitness Log** del perfil `BrUn3y/Brun3y` usando el workflow existente **Update Profile**, con la opción `strava_only=true`. El workflow regenera `assets/strava-widget.svg` y `assets/strava-pr-{5k,10k,21k}.svg` con los scripts versionados y los secretos ya configurados en GitHub Actions.
+> Actualiza **Personal Fitness Log** del perfil `BrUn3y/Brun3y` usando el workflow existente **Update Profile**, con la opción `strava_only=true`. El workflow regenera `assets/strava-widget.svg` y `assets/strava-pr-{5k,10k,21k}.svg` con los secretos ya configurados en GitHub Actions. Luego `python3 scripts/build_profile_svg.py` combina esos datos y el encabezado animado en `assets/profile-monolith.svg`, la única imagen del perfil que contiene el log y los récords.
 >
 > Conserva el diseño Monolith y el orden: últimas seis actividades públicas, de más reciente a más antigua, seguidas por los tres mejores tiempos de carrera en cada categoría. Todas las métricas deben proceder de Strava. Muestra los datos faltantes como no disponibles; no inventes tiempos, ritmos, pulsaciones, calorías ni distancias. No publiques actividades privadas, rutas, ubicaciones, IDs de actividad, respuestas crudas de la API ni credenciales. Si falla la consulta, conserva el último snapshot válido.
 >

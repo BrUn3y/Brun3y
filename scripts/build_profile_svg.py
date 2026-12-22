@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""Combine the Monolith banner and published Strava panels into one SVG."""
+
+from pathlib import Path
+from xml.etree import ElementTree as ET
+
+ASSETS = Path(__file__).resolve().parent.parent / 'assets'
+SVG_NS = 'http://www.w3.org/2000/svg'
+WIDTH = 1200
+PADDING = 16
+GAP = 12
+
+
+def svg_tag(name):
+    return f'{{{SVG_NS}}}{name}'
+
+
+def place_panel(root, name, left, top, width):
+    panel = ET.parse(ASSETS / name).getroot()
+    if panel.tag != svg_tag('svg'):
+        raise ValueError(f'Expected SVG panel: {name}')
+    height = round(width * int(panel.attrib['height']) / int(panel.attrib['width']))
+    panel.attrib.update(x=str(left), y=str(top), width=str(width), height=str(height))
+    root.append(panel)
+    return height
+
+
+def build_profile_svg():
+    root = ET.Element(svg_tag('svg'), {'role': 'img', 'aria-labelledby': 'profile-title profile-description'})
+    ET.SubElement(root, svg_tag('title'), {'id': 'profile-title'}).text = 'Edgar Bruney — Monolith personal profile'
+    ET.SubElement(root, svg_tag('desc'), {'id': 'profile-description'}).text = (
+        'Agentic AI Engineer, Cloud Architect, and Quantum Explorer. Personal Fitness Log with recent public activities '
+        'and 5K, 10K, and 21K running records. All fitness data comes from Strava.'
+    )
+    panel_width = WIDTH - 2 * PADDING
+    banner_height = place_panel(root, 'profile-header-monolith.svg', 0, 0, WIDTH)
+    log_top = banner_height + PADDING
+    log_height = place_panel(root, 'strava-widget.svg', PADDING, log_top, panel_width)
+    records_top = log_top + log_height + GAP
+    record_width = (panel_width - 2 * GAP) // 3
+    record_height = max(
+        place_panel(root, f'strava-pr-{distance}.svg', PADDING + index * (record_width + GAP), records_top, record_width)
+        for index, distance in enumerate(('5k', '10k', '21k'))
+    )
+    height = records_top + record_height + PADDING
+    root.attrib.update(width=str(WIDTH), height=str(height), viewBox=f'0 0 {WIDTH} {height}')
+    root.insert(2, ET.Element(svg_tag('rect'), {
+        'x': '0.5', 'y': str(banner_height - 1), 'width': str(WIDTH - 1),
+        'height': str(height - banner_height + 0.5), 'fill': '#101214', 'stroke': '#515964',
+    }))
+
+    ids = [node.attrib['id'] for node in root.iter() if 'id' in node.attrib]
+    if len(ids) != len(set(ids)):
+        raise ValueError('The profile panels contain duplicate SVG IDs')
+    return root
+
+
+if __name__ == '__main__':
+    ET.register_namespace('', SVG_NS)
+    profile = build_profile_svg()
+    ET.indent(profile, space='  ')
+    destination = ASSETS / 'profile-monolith.svg'
+    destination.write_text(ET.tostring(profile, encoding='unicode') + '\n', encoding='utf-8')
+    print(f'Updated {destination.name}')

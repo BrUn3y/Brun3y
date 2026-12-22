@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="profile-title profile-description" width="1200" height="1184" viewBox="0 0 1200 1184">
+  <title id="profile-title">Edgar Bruney — Monolith personal profile</title>
+  <desc id="profile-description">Agentic AI Engineer, Cloud Architect, and Quantum Explorer. Personal Fitness Log with recent public activities and 5K, 10K, and 21K running records. All fitness data comes from Strava.</desc>
+  <rect x="0.5" y="314" width="1199" height="869.5" fill="#101214" stroke="#515964" />
+  <svg viewBox="0 0 960 252" width="1200" height="315" role="img" aria-labelledby="header-title header-description" x="0" y="0">
+    <title id="header-title">Edgar Bruney</title>
+    <desc id="header-description">Agentic AI Engineer, Cloud Architect, and Quantum Explorer, also known as BrUn3y.</desc>
+    <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .cursor { animation: cursor-pulse 2.8s ease-in-out infinite; }
+    .scan { animation: scan-pass 8s ease-in-out infinite; }
+    .signal { animation: signal-pulse 4s ease-in-out infinite; }
+    @keyframes cursor-pulse {
+      0%, 100% { opacity: .95; }
+      50% { opacity: .3; }
+    }
+    @keyframes scan-pass {
+      0%, 15% { opacity: 0; transform: translateX(-95px); }
+      29% { opacity: .85; }
+      62%, 100% { opacity: 0; transform: translateX(355px); }
+    }
+    @keyframes signal-pulse {
+      0%, 100% { opacity: .45; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .scan, .signal { animation: none; }
+      .scan { display: none; }
+    }
+  </style>
+    <defs>
+      <linearGradient id="scan-light">
+        <stop stop-color="#cfd8df" stop-opacity="0" />
+        <stop offset=".5" stop-color="#cfd8df" stop-opacity=".28" />
+        <stop offset="1" stop-color="#cfd8df" stop-opacity="0" />
+      </linearGradient>
+      <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+        <path d="M0 18V0h18" fill="none" stroke="#363d45" stroke-opacity=".48" />
+      </pattern>
+      <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <rect width="4" height="10" fill="#68727c" />
+      </pattern>
+      <clipPath id="diagram-frame">
+        <path d="M660 55H903L936 88V204H704L660 160Z" />
+      </clipPath>
+    </defs>
+    <path d="M.5.5H934L959.5 26v225.5H.5Z" fill="#141618" stroke="#515964" />
+    <path d="M1 1h933l25 25v10H1Z" fill="#101214" />
+    <path d="M1 36h958M1 220h958" stroke="#424a53" />
+    <path d="M22 36V7h175l11 11v18Z" fill="#1c2025" stroke="#515964" />
+    <path d="M22 7h175" stroke="#e7ecf0" stroke-width="2" />
+    <g stroke="#9ba6b0" fill="none" stroke-width="1.2">
+      <rect x="35" y="15" width="13" height="13" />
+      <path d="m38 19 2 2-2 2m4 0h3M887 22h7m14-3v6m-3-3h6m14-3 6 6m0-6-6 6" />
+    </g>
+    <g clip-path="url(#diagram-frame)">
+      <rect x="660" y="55" width="276" height="149" fill="#181c20" />
+      <rect x="660" y="55" width="276" height="149" fill="url(#grid)" />
+      <path d="M748 61v138M846 61v138M675 95h252M686 164h241" fill="none" stroke="#4c5661" stroke-opacity=".55" stroke-dasharray="2 5" />
+      <path d="M705 75h174l29 29v75H757l-52-52Zm21 12 138 0 30 29v50H769l-43-43Z" fill="none" stroke="#505a65" />
+      <path d="m670 68 88 88h158m-235-88 88 88m-103-53 82 82h174m-237-37 43 43h187" fill="none" stroke="#727d88" stroke-opacity=".64" />
+      <path d="M766 114h45l14 14h59l-18 18H754Z" fill="url(#hatch)" opacity=".7" />
+      <text x="790" y="117" class="mono" fill="#bac4ce" opacity=".43" font-size="47" font-weight="700" letter-spacing="-3">02</text>
+      <circle cx="907" cy="181" r="6" fill="none" stroke="#77838e" />
+      <rect class="scan" x="643" y="55" width="70" height="149" fill="url(#scan-light)" opacity="0" />
+    </g>
+    <path d="M660 55h243l33 33v116H704l-44-44Z" fill="none" stroke="#48535e" />
+    <path d="M675 55h30m231 124v25h-25" fill="none" stroke="#87939e" />
+    <g class="mono">
+      <text x="59" y="26" fill="#e1e8ee" font-size="12" letter-spacing="1.4">PROFILE.MD</text>
+      <path d="M36 79h14" stroke="#e7ecf0" stroke-width="3" />
+      <text x="60" y="83" fill="#aeb9c4" font-size="12" letter-spacing="2.6">MONOLITH / SERIES 02</text>
+      <text x="33" y="146" fill="#ecf1f5" font-size="58" font-weight="700" letter-spacing="-3.4">Edgar Bruney<tspan class="cursor" dx="3">_</tspan>
+      </text>
+      <text x="37" y="186" fill="#c0c9d2" font-family="system-ui, -apple-system, sans-serif" font-size="22">Agentic AI Engineer · Cloud Architect · Quantum Explorer</text>
+      <circle class="signal" cx="25" cy="236.5" r="3.5" fill="#dfe7ef" />
+      <text x="38" y="240" fill="#acb7c2" font-size="10" letter-spacing="1.6">@BRUN3Y / PUBLIC PROFILE</text>
+      <text x="935" y="240" text-anchor="end" fill="#acb7c2" font-size="10" letter-spacing="1.6">UTF-8</text>
+    </g>
+  </svg>
+  <svg width="1168" height="499" viewBox="0 0 1200 513" role="img" aria-label="Personal Fitness Log. Data from Strava." font-family="ui-monospace, Menlo, Consolas, monospace" x="16" y="331">
+    <path d="M.5.5H1180L1199.5 20v492.5H.5Z" fill="#141618" stroke="#424a53" />
+    <path d="M1 34h1198" stroke="#424a53" />
+    <path d="M16 34V6h174l11 11v17Z" fill="#1b1f23" stroke="#424a53" />
+    <path d="M16 6h174" stroke="#ecf1f5" stroke-width="2" />
+    <path d="m27 16 4 4-4 4m8 0h5" fill="none" stroke="#b4bfca" stroke-width="1.5" />
+    <text x="49" y="24" font-size="13" fill="#ecf1f5" font-weight="700">FITNESS.LOG</text>
+    <text x="1180" y="24" font-size="13" fill="#ff865a" font-weight="700" text-anchor="end">STRAVA</text>
+    <text x="24" y="66" font-size="25" fill="#ecf1f5" font-weight="700">Personal Fitness Log</text>
+    <text x="24" y="88" font-size="14" fill="#b4bfca">RECENT PUBLIC ACTIVITIES / NEWEST FIRST</text>
+    <defs>
+      <clipPath id="activity-column">
+        <rect x="24" y="134" width="456" height="347" />
+      </clipPath>
+    </defs>
+    <rect x="1" y="102" width="1198" height="32" fill="#1b1f23" />
+    <text x="24" y="123" font-size="15" fill="#b4bfca" font-weight="700">ACTIVITY / DATE</text>
+    <text x="500" y="123" font-size="15" fill="#b4bfca" font-weight="700">MOVING TIME</text>
+    <text x="650" y="123" font-size="15" fill="#b4bfca" font-weight="700">AVG HR</text>
+    <text x="800" y="123" font-size="15" fill="#b4bfca" font-weight="700">CALORIES</text>
+    <text x="1000" y="123" font-size="15" fill="#b4bfca" font-weight="700">DISTANCE</text>
+    <path d="M1 134h1198" stroke="#424a53" />
+    <text x="24" y="158" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)">
+      <tspan fill="#ff865a">[WORKOUT]</tspan> Entrenamiento con pesas a la hora d...</text>
+    <text x="24" y="176" font-size="15" fill="#b4bfca">Dec 21, 2026</text>
+    <text x="500" y="158" font-size="20" fill="#ecf1f5">1h 19m</text>
+    <text x="650" y="158" font-size="20" fill="#ecf1f5">130 bpm</text>
+    <text x="800" y="158" font-size="20" fill="#ecf1f5">663 kcal</text>
+    <text x="1000" y="158" font-size="20" fill="#ecf1f5">—</text>
+    <path d="M1 191h1198" stroke="#424a53" />
+    <text x="24" y="215" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)">
+      <tspan fill="#ff865a">[WORKOUT]</tspan> Crossfit a la hora del almuerzo</text>
+    <text x="24" y="233" font-size="15" fill="#b4bfca">Dec 19, 2026</text>
+    <text x="500" y="215" font-size="20" fill="#ecf1f5">1h 1m</text>
+    <text x="650" y="215" font-size="20" fill="#ecf1f5">141 bpm</text>
+    <text x="800" y="215" font-size="20" fill="#ecf1f5">593 kcal</text>
+    <text x="1000" y="215" font-size="20" fill="#ecf1f5">—</text>
+    <path d="M1 248h1198" stroke="#424a53" />
+    <text x="24" y="272" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)">
+      <tspan fill="#ff865a">[WORKOUT]</tspan> Entrenamiento con pesas a la hora d...</text>
+    <text x="24" y="290" font-size="15" fill="#b4bfca">Dec 18, 2026</text>
+    <text x="500" y="272" font-size="20" fill="#ecf1f5">52m 10s</text>
+    <text x="650" y="272" font-size="20" fill="#ecf1f5">111 bpm</text>
+    <text x="800" y="272" font-size="20" fill="#ecf1f5">301 kcal</text>
+    <text x="1000" y="272" font-size="20" fill="#ecf1f5">—</text>
+    <path d="M1 305h1198" stroke="#424a53" />
+    <text x="24" y="329" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)">
+      <tspan fill="#ff865a">[WORKOUT]</tspan> Entrenamiento vespertino</text>
+    <text x="24" y="347" font-size="15" fill="#b4bfca">Dec 11, 2026</text>
+    <text x="500" y="329" font-size="20" fill="#ecf1f5">49m 25s</text>
+    <text x="650" y="329" font-size="20" fill="#ecf1f5">141 bpm</text>
+    <text x="800" y="329" font-size="20" fill="#ecf1f5">483 kcal</text>
+    <text x="1000" y="329" font-size="20" fill="#ecf1f5">—</text>
+    <path d="M1 362h1198" stroke="#424a53" />
+    <text x="24" y="386" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)">
+      <tspan fill="#ff865a">[RUN]</tspan> Carrera por la mañana</text>
+    <text x="24" y="404" font-size="15" fill="#b4bfca">Dec 06, 2026</text>
+    <text x="500" y="386" font-size="20" fill="#ecf1f5">53m 6s</text>
+    <text x="650" y="386" font-size="20" fill="#ecf1f5">180 bpm</text>
+    <text x="800" y="386" font-size="20" fill="#ecf1f5">745 kcal</text>
+    <text x="1000" y="386" font-size="20" fill="#ecf1f5">10.18 km</text>
+    <path d="M1 419h1198" stroke="#424a53" />
+    <text x="24" y="443" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)">
+      <tspan fill="#ff865a">[WORKOUT]</tspan> Entrenamiento a la hora del almuerzo</text>
+    <text x="24" y="461" font-size="15" fill="#b4bfca">Dec 05, 2026</text>
+    <text x="500" y="443" font-size="20" fill="#ecf1f5">56m 5s</text>
+    <text x="650" y="443" font-size="20" fill="#ecf1f5">142 bpm</text>
+    <text x="800" y="443" font-size="20" fill="#ecf1f5">547 kcal</text>
+    <text x="1000" y="443" font-size="20" fill="#ecf1f5">—</text>
+    <path d="M1 481h1198" stroke="#424a53" />
+    <text x="24" y="502" font-size="13" fill="#b4bfca">06 ENTRIES</text>
+    <text x="1180" y="502" font-size="13" fill="#b4bfca" text-anchor="end">SOURCE: STRAVA</text>
+  </svg>
+  <svg width="381" height="326" viewBox="0 0 400 342" role="img" aria-label="5K Personal Records. Data from Strava." font-family="ui-monospace, Menlo, Consolas, monospace" x="16" y="842">
+    <path d="M.5.5H380L399.5 20v321.5H.5Z" fill="#141618" stroke="#424a53" />
+    <path d="M1 34h398" stroke="#424a53" />
+    <path d="M16 34V6h174l11 11v17Z" fill="#1b1f23" stroke="#424a53" />
+    <path d="M16 6h174" stroke="#ecf1f5" stroke-width="2" />
+    <path d="m27 16 4 4-4 4m8 0h5" fill="none" stroke="#b4bfca" stroke-width="1.5" />
+    <text x="49" y="24" font-size="13" fill="#ecf1f5" font-weight="700">PR_5K.LOG</text>
+    <text x="380" y="24" font-size="13" fill="#ff865a" font-weight="700" text-anchor="end">STRAVA</text>
+    <text x="24" y="66" font-size="25" fill="#ecf1f5" font-weight="700">5K Personal Records</text>
+    <text x="24" y="88" font-size="14" fill="#b4bfca">FASTEST PUBLIC RUNS</text>
+    <path d="M24 103h352" stroke="#424a53" />
+    <rect x="24" y="116" width="34" height="28" fill="#1b1f23" stroke="#424a53" />
+    <text x="31" y="135" font-size="17" fill="#ff865a" font-weight="700">01</text>
+    <text x="72" y="126" font-size="20" fill="#ecf1f5" font-weight="700">20:28</text>
+    <text x="72" y="146" font-size="16" fill="#b4bfca">4:19 /km  |  Apr 19, 2026</text>
+    <text x="72" y="162" font-size="14" fill="#b4bfca">AVG HR: 165 bpm</text>
+    <path d="M24 168h352" stroke="#424a53" />
+    <rect x="24" y="181" width="34" height="28" fill="#1b1f23" stroke="#424a53" />
+    <text x="31" y="200" font-size="17" fill="#b4bfca" font-weight="700">02</text>
+    <text x="72" y="191" font-size="20" fill="#ecf1f5" font-weight="700">21:29</text>
+    <text x="72" y="211" font-size="16" fill="#b4bfca">4:14 /km  |  Mar 08, 2026</text>
+    <text x="72" y="227" font-size="14" fill="#b4bfca">AVG HR: 164 bpm</text>
+    <path d="M24 233h352" stroke="#424a53" />
+    <rect x="24" y="246" width="34" height="28" fill="#1b1f23" stroke="#424a53" />
+    <text x="31" y="265" font-size="17" fill="#b4bfca" font-weight="700">03</text>
+    <text x="72" y="256" font-size="20" fill="#ecf1f5" font-weight="700">22:26</text>
+    <text x="72" y="276" font-size="16" fill="#b4bfca">4:21 /km  |  Aug 15, 2026</text>
+    <text x="72" y="292" font-size="14" fill="#b4bfca">AVG HR: 176 bpm</text>
+    <path d="M1 310h398" stroke="#424a53" />
+    <text x="24" y="331" font-size="13" fill="#b4bfca">03 RECORDS</text>
+    <text x="380" y="331" font-size="13" fill="#b4bfca" text-anchor="end">SOURCE: STRAVA</text>
+  </svg>
+  <svg width="381" height="326" viewBox="0 0 400 342" role="img" aria-label="10K Personal Records. Data from Strava." font-family="ui-monospace, Menlo, Consolas, monospace" x="409" y="842">
+    <path d="M.5.5H380L399.5 20v321.5H.5Z" fill="#141618" stroke="#424a53" />
+    <path d="M1 34h398" stroke="#424a53" />
+    <path d="M16 34V6h174l11 11v17Z" fill="#1b1f23" stroke="#424a53" />
+    <path d="M16 6h174" stroke="#ecf1f5" stroke-width="2" />
+    <path d="m27 16 4 4-4 4m8 0h5" fill="none" stroke="#b4bfca" stroke-width="1.5" />
+    <text x="49" y="24" font-size="13" fill="#ecf1f5" font-weight="700">PR_10K.LOG</text>
+    <text x="380" y="24" font-size="13" fill="#ff865a" font-weight="700" text-anchor="end">STRAVA</text>
+    <text x="24" y="66" font-size="25" fill="#ecf1f5" font-weight="700">10K Personal Records</text>
+    <text x="24" y="88" font-size="14" fill="#b4bfca">FASTEST PUBLIC RUNS</text>
+    <path d="M24 103h352" stroke="#424a53" />
+    <rect x="24" y="116" width="34" height="28" fill="#1b1f23" stroke="#424a53" />
+    <text x="31" y="135" font-size="17" fill="#ff865a" font-weight="700">01</text>
+    <text x="72" y="126" font-size="20" fill="#ecf1f5" font-weight="700">43:51</text>
+    <text x="72" y="146" font-size="16" fill="#b4bfca">4:23 /km  |  Dec 17, 2023</text>
+    <path d="M24 168h352" stroke="#424a53" />
+    <rect x="24" y="181" width="34" height="28" fill="#1b1f23" stroke="#424a53" />
+    <text x="31" y="200" font-size="17" fill="#b4bfca" font-weight="700">02</text>
+    <text x="72" y="191" font-size="20" fill="#ecf1f5" font-weight="700">46:58</text>
+    <text x="72" y="211" font-size="16" fill="#b4bfca">4:39 /km  |  May 11, 2025</text>
+    <text x="72" y="227" font-size="14" fill="#b4bfca">AVG HR: 159 bpm</text>
+    <path d="M24 233h352" stroke="#424a53" />
+    <rect x="24" y="246" width="34" height="28" fill="#1b1f23" stroke="#424a53" />
+    <text x="31" y="265" font-size="17" fill="#b4bfca" font-weight="700">03</text>
+    <text x="72" y="256" font-size="20" fill="#ecf1f5" font-weight="700">47:46</text>
+    <text x="72" y="276" font-size="16" fill="#b4bfca">4:44 /km  |  Oct 16, 2026</text>
+    <text x="72" y="292" font-size="14" fill="#b4bfca">AVG HR: 178 bpm</text>
+    <path d="M1 310h398" stroke="#424a53" />
+    <text x="24" y="331" font-size="13" fill="#b4bfca">03 RECORDS</text>
+    <text x="380" y="331" font-size="13" fill="#b4bfca" text-anchor="end">SOURCE: STRAVA</text>
+  </svg>
+  <svg width="381" height="326" viewBox="0 0 400 342" role="img" aria-label="21K Personal Records. Data from Strava." font-family="ui-monospace, Menlo, Consolas, monospace" x="802" y="842">
+    <path d="M.5.5H380L399.5 20v321.5H.5Z" fill="#141618" stroke="#424a53" />
+    <path d="M1 34h398" stroke="#424a53" />
+    <path d="M16 34V6h174l11 11v17Z" fill="#1b1f23" stroke="#424a53" />
+    <path d="M16 6h174" stroke="#ecf1f5" stroke-width="2" />
+    <path d="m27 16 4 4-4 4m8 0h5" fill="none" stroke="#b4bfca" stroke-width="1.5" />
+    <text x="49" y="24" font-size="13" fill="#ecf1f5" font-weight="700">PR_21K.LOG</text>
+    <text x="380" y="24" font-size="13" fill="#ff865a" font-weight="700" text-anchor="end">STRAVA</text>
+    <text x="24" y="66" font-size="25" fill="#ecf1f5" font-weight="700">21K Personal Records</text>
+    <text x="24" y="88" font-size="14" fill="#b4bfca">FASTEST PUBLIC RUNS</text>
+    <path d="M24 103h352" stroke="#424a53" />
+    <rect x="24" y="116" width="34" height="28" fill="#1b1f23" stroke="#424a53" />
+    <text x="31" y="135" font-size="17" fill="#ff865a" font-weight="700">01</text>
+    <text x="72" y="126" font-size="20" fill="#ecf1f5" font-weight="700">1h 48m 01s</text>
+    <text x="72" y="146" font-size="16" fill="#b4bfca">5:04 /km  |  May 25, 2025</text>
+    <text x="72" y="162" font-size="14" fill="#b4bfca">AVG HR: 157 bpm</text>
+    <path d="M24 168h352" stroke="#424a53" />
+    <rect x="24" y="181" width="34" height="28" fill="#1b1f23" stroke="#424a53" />
+    <text x="31" y="200" font-size="17" fill="#b4bfca" font-weight="700">02</text>
+    <text x="72" y="191" font-size="20" fill="#ecf1f5" font-weight="700">1h 48m 36s</text>
+    <text x="72" y="211" font-size="16" fill="#b4bfca">5:05 /km  |  May 31, 2026</text>
+    <text x="72" y="227" font-size="14" fill="#b4bfca">AVG HR: 178 bpm</text>
+    <path d="M24 233h352" stroke="#424a53" />
+    <rect x="24" y="246" width="34" height="28" fill="#1b1f23" stroke="#424a53" />
+    <text x="31" y="265" font-size="17" fill="#b4bfca" font-weight="700">03</text>
+    <text x="72" y="256" font-size="20" fill="#ecf1f5" font-weight="700">1h 51m 54s</text>
+    <text x="72" y="276" font-size="16" fill="#b4bfca">5:13 /km  |  Feb 23, 2025</text>
+    <text x="72" y="292" font-size="14" fill="#b4bfca">AVG HR: 176 bpm</text>
+    <path d="M1 310h398" stroke="#424a53" />
+    <text x="24" y="331" font-size="13" fill="#b4bfca">03 RECORDS</text>
+    <text x="380" y="331" font-size="13" fill="#b4bfca" text-anchor="end">SOURCE: STRAVA</text>
+  </svg>
+</svg>
