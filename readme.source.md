@@ -152,7 +152,7 @@ I write on [Medium](https://medium.com/@brun3y) about AI agents, athletic perfor
 
 All activity and record data in this section comes from **Strava**. The log shows my latest public sessions, newest first.
 
-<a href="./assets/strava-widget.svg"><img src="./assets/strava-widget.svg" alt="Recent Strava activities: workout, date, moving time, average heart rate, calories, and distance when available" width="100%" /></a>
+<a href="./assets/strava-widget.svg"><img src="https://raw.githubusercontent.com/BrUn3y/Brun3y/refs/heads/master/assets/strava-widget.svg?v=monolith-1" alt="Recent Strava activities: workout, date, moving time, average heart rate, calories, and distance when available" width="100%" /></a>
 
 #### Running records · 5K / 10K / 21K
 
@@ -160,9 +160,9 @@ Best moving times grouped by distance from my public Strava runs.
 
 <div align="center">
 
-<a href="./assets/strava-pr-5k.svg"><img src="./assets/strava-pr-5k.svg" alt="5K running records from Strava" width="32%" /></a>
-<a href="./assets/strava-pr-10k.svg"><img src="./assets/strava-pr-10k.svg" alt="10K running records from Strava" width="32%" /></a>
-<a href="./assets/strava-pr-21k.svg"><img src="./assets/strava-pr-21k.svg" alt="21K running records from Strava" width="32%" /></a>
+<a href="./assets/strava-pr-5k.svg"><img src="https://raw.githubusercontent.com/BrUn3y/Brun3y/refs/heads/master/assets/strava-pr-5k.svg?v=monolith-1" alt="5K running records from Strava" width="32%" /></a>
+<a href="./assets/strava-pr-10k.svg"><img src="https://raw.githubusercontent.com/BrUn3y/Brun3y/refs/heads/master/assets/strava-pr-10k.svg?v=monolith-1" alt="10K running records from Strava" width="32%" /></a>
+<a href="./assets/strava-pr-21k.svg"><img src="https://raw.githubusercontent.com/BrUn3y/Brun3y/refs/heads/master/assets/strava-pr-21k.svg?v=monolith-1" alt="21K running records from Strava" width="32%" /></a>
 
 </div>
 
