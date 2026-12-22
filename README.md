@@ -60,6 +60,7 @@ His comprehensive technical stack includes:
 
 Quick list of projects where I have contributed upstream:
 
+* **[BeeAI Framework](https://github.com/i-am-bee/beeai-framework)** — [#1536](https://github.com/i-am-bee/beeai-framework/pull/1536) clear error for Groq embeddings in the adapters (merged Jul 3, 2026) and [#1552](https://github.com/i-am-bee/beeai-framework/pull/1552) typo fixes across docs, examples and source comments (merged Jul 8, 2026); earlier [#1460](https://github.com/i-am-bee/beeai-framework/pull/1460) (DuckDuckGo backend parameter) closed unmerged (May 28, 2026).
 * **[Qiskit/qiskit-ibm-runtime](https://github.com/Qiskit/qiskit-ibm-runtime)** — [#3426](https://github.com/Qiskit/qiskit-ibm-runtime/pull/3426) Session/Batch timestamps and [#3425](https://github.com/Qiskit/qiskit-ibm-runtime/pull/3425) NaN angle validation in `rzz` (both merged: #3426 Oct 7, #3425 Nov 26, 2026).
 * **[Qiskit/qiskit-sqd](https://github.com/Qiskit/qiskit-sqd)** (formerly qiskit-addon-sqd; 106⭐, 50 forks) — Sample-based Quantum Diagonalization contributions.
 * **[dam-agents/dam](https://github.com/dam-agents/dam)** — [#4287](https://github.com/dam-agents/dam/pull/4287) and [#4285](https://github.com/dam-agents/dam/pull/4285) Hacktoberfest UI fixes (Oct 2026); [dam-starter-kits #18](https://github.com/dam-agents/dam-starter-kits/pull/18) adds Qiskit Lab to the starter-kit catalog (all merged; #18 on Nov 18, 2026).
