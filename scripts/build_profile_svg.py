@@ -9,16 +9,40 @@ SVG_NS = 'http://www.w3.org/2000/svg'
 WIDTH = 1200
 PADDING = 16
 GAP = 12
+ACTIVITY_TRANSLATIONS = {
+    'carrera por la mañana': 'Morning run',
+    'crossfit a la hora del almuerzo': 'Lunchtime CrossFit',
+    'entrenamiento a la hora del almuerzo': 'Lunchtime workout',
+    'entrenamiento con pesas a la hora d...': 'Weight training',
+    'entrenamiento vespertino': 'Evening workout',
+}
+ACTIVITY_LABELS = {'[RUN]': 'Run', '[WALK]': 'Walk', '[RIDE]': 'Ride'}
 
 
 def svg_tag(name):
     return f'{{{SVG_NS}}}{name}'
 
 
+def format_fitness_log(panel):
+    panel.set('aria-label', 'Personal System Logs. Public fitness activity from Strava.')
+    for node in panel.findall(svg_tag('text')):
+        if node.text == 'Personal Fitness Log':
+            node.text = 'Personal System Logs'
+        elif node.text == 'RECENT PUBLIC ACTIVITIES / NEWEST FIRST':
+            node.text = 'FITNESS / RECENT PUBLIC ACTIVITIES / NEWEST FIRST'
+        elif node.get('clip-path') == 'url(#activity-column)':
+            kind = node.find(svg_tag('tspan'))
+            name = (kind.tail or '').strip().casefold()
+            label = ACTIVITY_TRANSLATIONS.get(name) or ACTIVITY_LABELS.get(kind.text, 'Workout')
+            kind.tail = f' {label}'
+
+
 def place_panel(root, name, left, top, width):
     panel = ET.parse(ASSETS / name).getroot()
     if panel.tag != svg_tag('svg'):
         raise ValueError(f'Expected SVG panel: {name}')
+    if name == 'strava-widget.svg':
+        format_fitness_log(panel)
     height = round(width * int(panel.attrib['height']) / int(panel.attrib['width']))
     panel.attrib.update(x=str(left), y=str(top), width=str(width), height=str(height))
     root.append(panel)
@@ -29,8 +53,8 @@ def build_profile_svg():
     root = ET.Element(svg_tag('svg'), {'role': 'img', 'aria-labelledby': 'profile-title profile-description'})
     ET.SubElement(root, svg_tag('title'), {'id': 'profile-title'}).text = 'Edgar Bruney — Monolith personal profile'
     ET.SubElement(root, svg_tag('desc'), {'id': 'profile-description'}).text = (
-        'Agentic AI Engineer, Cloud Architect, and Quantum Explorer. Personal Fitness Log with recent public activities '
-        'and 5K, 10K, and 21K running records. All fitness data comes from Strava.'
+        'Agentic AI Engineer, Cloud Architect, and Quantum Explorer. Personal System Logs with recent public fitness '
+        'activities and 5K, 10K, and 21K running records. All fitness data comes from Strava.'
     )
     panel_width = WIDTH - 2 * PADDING
     banner_height = place_panel(root, 'profile-header-monolith.svg', 0, 0, WIDTH)

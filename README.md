@@ -1,4 +1,4 @@
-[![Edgar Bruney — Monolith profile and personal fitness log with recent public activities and 5K, 10K, and 21K records from Strava](https://raw.githubusercontent.com/BrUn3y/Brun3y/refs/heads/master/assets/profile-monolith.svg)](./assets/profile-monolith.svg)
+[![Edgar Bruney — Monolith profile and Personal System Logs: public fitness activity and 5K, 10K, and 21K records from Strava](https://raw.githubusercontent.com/BrUn3y/Brun3y/refs/heads/master/assets/profile-monolith.svg)](./assets/profile-monolith.svg)
 
 ***
 
@@ -138,12 +138,13 @@ I write on [Medium](https://medium.com/@brun3y) about AI agents, athletic perfor
 
 ***
 
-### 🎧 Now Playing on Spotify
+### Spotify Listening Log
 
 <div align="center">
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=brun3y\&cover_image=true\&theme=default\&show_offline=false\&background_color=121212\&interchange=false\&profanity=false\&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
-
+  <img src="./assets/spotify-log-header.svg" width="460" alt="Spotify Listening Log" /><br />
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=brun3y&amp;theme=spotify-embed&amp;mode=dark&amp;border_radius=0&amp;cover_image=true&amp;show_offline=false" width="460" alt="Spotify playback status, song, artist, and cover art" />
+  </a>
 </div>
 
 ***
