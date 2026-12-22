@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="profile-title profile-description" width="1200" height="1184" viewBox="0 0 1200 1184">
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="profile-title profile-description" width="1200" height="1398" viewBox="0 0 1200 1398">
   <title id="profile-title">Edgar Bruney — Monolith personal profile</title>
-  <desc id="profile-description">Agentic AI Engineer, Cloud Architect, and Quantum Explorer. Personal System Logs with recent public fitness activities and 5K, 10K, and 21K running records. All fitness data comes from Strava.</desc>
-  <rect x="0.5" y="314" width="1199" height="869.5" fill="#101214" stroke="#515964" />
+  <desc id="profile-description">Agentic AI Engineer, Cloud Architect, and Quantum Explorer. Personal System Logs with recent public fitness activities and 5K, 10K, and 21K running records from Strava. Daily steps for the last 10 completed days are from Google Health.</desc>
+  <rect x="0.5" y="314" width="1199" height="1083.5" fill="#101214" stroke="#515964" />
   <svg viewBox="0 0 960 252" width="1200" height="315" role="img" aria-labelledby="header-title header-description" x="0" y="0">
     <title id="header-title">Edgar Bruney</title>
     <desc id="header-description">Agentic AI Engineer, Cloud Architect, and Quantum Explorer, also known as BrUn3y.</desc>
@@ -151,7 +151,49 @@
     <text x="24" y="502" font-size="13" fill="#b4bfca">06 ENTRIES</text>
     <text x="1180" y="502" font-size="13" fill="#b4bfca" text-anchor="end">SOURCE: STRAVA</text>
   </svg>
-  <svg width="381" height="326" viewBox="0 0 400 342" role="img" aria-label="5K Personal Records. Data from Strava." font-family="ui-monospace, Menlo, Consolas, monospace" x="16" y="842">
+  <svg id="google-health-steps-panel" width="1168" height="202" viewBox="0 0 1200 208" font-family="ui-monospace, Menlo, Consolas, monospace" x="16" y="842">
+    <rect x="0.5" y="0.5" width="1199" height="207" fill="#141618" stroke="#424a53" />
+    <g id="google-health-steps" role="img" aria-label="Daily steps for the last 10 completed days">
+      <path d="M1 0h1198" stroke="#424a53" />
+      <text x="24" y="25" font-size="15" fill="#ecf1f5" font-weight="700">DAILY STEPS / LAST 10 DAYS</text>
+      <text x="1180" y="25" font-size="13" fill="#8ab4f8" font-weight="700" text-anchor="end">SOURCE: GOOGLE HEALTH</text>
+      <text x="24" y="45" font-size="12" fill="#b4bfca">COMPLETED DAYS / MEXICO CITY</text>
+      <path d="M24 170h1152" stroke="#424a53" />
+      <path d="M24 126h1152" stroke="#424a53" />
+      <path d="M24 82h1152" stroke="#424a53" />
+      <rect x="60" y="93" width="44" height="77" fill="#8ab4f8" />
+      <text x="82" y="86" font-size="13" fill="#8ab4f8" text-anchor="middle">16,748</text>
+      <text x="82" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/12</text>
+      <rect x="175" y="108" width="44" height="62" fill="#8ab4f8" />
+      <text x="197" y="101" font-size="13" fill="#8ab4f8" text-anchor="middle">13,418</text>
+      <text x="197" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/13</text>
+      <rect x="290" y="121" width="44" height="49" fill="#8ab4f8" />
+      <text x="312" y="114" font-size="13" fill="#8ab4f8" text-anchor="middle">10,719</text>
+      <text x="312" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/14</text>
+      <rect x="405" y="108" width="44" height="62" fill="#8ab4f8" />
+      <text x="427" y="101" font-size="13" fill="#8ab4f8" text-anchor="middle">13,520</text>
+      <text x="427" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/15</text>
+      <rect x="520" y="124" width="44" height="46" fill="#8ab4f8" />
+      <text x="542" y="117" font-size="13" fill="#8ab4f8" text-anchor="middle">10,061</text>
+      <text x="542" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/16</text>
+      <rect x="635" y="119" width="44" height="51" fill="#8ab4f8" />
+      <text x="657" y="112" font-size="13" fill="#8ab4f8" text-anchor="middle">11,200</text>
+      <text x="657" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/17</text>
+      <rect x="750" y="86" width="44" height="84" fill="#8ab4f8" />
+      <text x="772" y="79" font-size="13" fill="#8ab4f8" text-anchor="middle">18,229</text>
+      <text x="772" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/18</text>
+      <rect x="865" y="82" width="44" height="88" fill="#8ab4f8" />
+      <text x="887" y="75" font-size="13" fill="#8ab4f8" text-anchor="middle">19,043</text>
+      <text x="887" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/19</text>
+      <rect x="980" y="99" width="44" height="71" fill="#8ab4f8" />
+      <text x="1002" y="92" font-size="13" fill="#8ab4f8" text-anchor="middle">15,370</text>
+      <text x="1002" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/20</text>
+      <rect x="1095" y="85" width="44" height="85" fill="#8ab4f8" />
+      <text x="1117" y="78" font-size="13" fill="#8ab4f8" text-anchor="middle">18,419</text>
+      <text x="1117" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/21</text>
+    </g>
+  </svg>
+  <svg width="381" height="326" viewBox="0 0 400 342" role="img" aria-label="5K Personal Records. Data from Strava." font-family="ui-monospace, Menlo, Consolas, monospace" x="16" y="1056">
     <path d="M.5.5H380L399.5 20v321.5H.5Z" fill="#141618" stroke="#424a53" />
     <path d="M1 34h398" stroke="#424a53" />
     <path d="M16 34V6h174l11 11v17Z" fill="#1b1f23" stroke="#424a53" />
@@ -183,7 +225,7 @@
     <text x="24" y="331" font-size="13" fill="#b4bfca">03 RECORDS</text>
     <text x="380" y="331" font-size="13" fill="#b4bfca" text-anchor="end">SOURCE: STRAVA</text>
   </svg>
-  <svg width="381" height="326" viewBox="0 0 400 342" role="img" aria-label="10K Personal Records. Data from Strava." font-family="ui-monospace, Menlo, Consolas, monospace" x="409" y="842">
+  <svg width="381" height="326" viewBox="0 0 400 342" role="img" aria-label="10K Personal Records. Data from Strava." font-family="ui-monospace, Menlo, Consolas, monospace" x="409" y="1056">
     <path d="M.5.5H380L399.5 20v321.5H.5Z" fill="#141618" stroke="#424a53" />
     <path d="M1 34h398" stroke="#424a53" />
     <path d="M16 34V6h174l11 11v17Z" fill="#1b1f23" stroke="#424a53" />
@@ -214,7 +256,7 @@
     <text x="24" y="331" font-size="13" fill="#b4bfca">03 RECORDS</text>
     <text x="380" y="331" font-size="13" fill="#b4bfca" text-anchor="end">SOURCE: STRAVA</text>
   </svg>
-  <svg width="381" height="326" viewBox="0 0 400 342" role="img" aria-label="21K Personal Records. Data from Strava." font-family="ui-monospace, Menlo, Consolas, monospace" x="802" y="842">
+  <svg width="381" height="326" viewBox="0 0 400 342" role="img" aria-label="21K Personal Records. Data from Strava." font-family="ui-monospace, Menlo, Consolas, monospace" x="802" y="1056">
     <path d="M.5.5H380L399.5 20v321.5H.5Z" fill="#141618" stroke="#424a53" />
     <path d="M1 34h398" stroke="#424a53" />
     <path d="M16 34V6h174l11 11v17Z" fill="#1b1f23" stroke="#424a53" />

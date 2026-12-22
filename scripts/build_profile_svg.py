@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""Combine the Monolith banner and published Strava panels into one SVG."""
+"""Combine the Monolith banner and published fitness panels into one SVG."""
 
+from __future__ import annotations
+
+from argparse import ArgumentParser
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
 ASSETS = Path(__file__).resolve().parent.parent / 'assets'
+DESTINATION = ASSETS / 'profile-monolith.svg'
 SVG_NS = 'http://www.w3.org/2000/svg'
+STEPS_ID = 'google-health-steps-panel'
 WIDTH = 1200
 PADDING = 16
 GAP = 12
@@ -37,30 +42,50 @@ def format_fitness_log(panel):
             kind.tail = f' {label}'
 
 
-def place_panel(root, name, left, top, width):
-    panel = ET.parse(ASSETS / name).getroot()
+def place_svg_panel(root: ET.Element, panel: ET.Element, left: int, top: int, width: int) -> int:
     if panel.tag != svg_tag('svg'):
-        raise ValueError(f'Expected SVG panel: {name}')
-    if name == 'strava-widget.svg':
-        format_fitness_log(panel)
-    height = round(width * int(panel.attrib['height']) / int(panel.attrib['width']))
+        raise ValueError('Expected an SVG panel')
+    _, _, source_width, source_height = panel.attrib['viewBox'].split()
+    height = round(width * float(source_height) / float(source_width))
     panel.attrib.update(x=str(left), y=str(top), width=str(width), height=str(height))
     root.append(panel)
     return height
 
 
-def build_profile_svg():
+def place_panel(root, name, left, top, width, source=None):
+    panel = ET.parse(source or ASSETS / name).getroot()
+    if name == 'strava-widget.svg':
+        format_fitness_log(panel)
+    return place_svg_panel(root, panel, left, top, width)
+
+
+def load_steps_panel(panel_path: Path | None) -> ET.Element | None:
+    if panel_path is not None:
+        panel = ET.parse(panel_path).getroot()
+        if panel.tag != svg_tag('svg') or panel.get('id') != STEPS_ID:
+            raise ValueError('Expected the Google Health steps panel')
+        return panel
+    if DESTINATION.exists():
+        profile = ET.parse(DESTINATION).getroot()
+        return profile.find(f"{svg_tag('svg')}[@id='{STEPS_ID}']")
+    return None
+
+
+def build_profile_svg(steps_panel: ET.Element | None = None, fitness_panel: Path | None = None) -> ET.Element:
     root = ET.Element(svg_tag('svg'), {'role': 'img', 'aria-labelledby': 'profile-title profile-description'})
     ET.SubElement(root, svg_tag('title'), {'id': 'profile-title'}).text = 'Edgar Bruney — Monolith personal profile'
     ET.SubElement(root, svg_tag('desc'), {'id': 'profile-description'}).text = (
         'Agentic AI Engineer, Cloud Architect, and Quantum Explorer. Personal System Logs with recent public fitness '
-        'activities and 5K, 10K, and 21K running records. All fitness data comes from Strava.'
+        'activities and 5K, 10K, and 21K running records from Strava.'
+        + (' Daily steps for the last 10 completed days are from Google Health.' if steps_panel is not None else '')
     )
     panel_width = WIDTH - 2 * PADDING
     banner_height = place_panel(root, 'profile-header-monolith.svg', 0, 0, WIDTH)
     log_top = banner_height + PADDING
-    log_height = place_panel(root, 'strava-widget.svg', PADDING, log_top, panel_width)
+    log_height = place_panel(root, 'strava-widget.svg', PADDING, log_top, panel_width, source=fitness_panel)
     records_top = log_top + log_height + GAP
+    if steps_panel is not None:
+        records_top += place_svg_panel(root, steps_panel, PADDING, records_top, panel_width) + GAP
     record_width = (panel_width - 2 * GAP) // 3
     record_height = max(
         place_panel(root, f'strava-pr-{distance}.svg', PADDING + index * (record_width + GAP), records_top, record_width)
@@ -80,9 +105,13 @@ def build_profile_svg():
 
 
 if __name__ == '__main__':
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument('--steps-panel', type=Path)
+    parser.add_argument('--fitness-panel', type=Path)
+    parser.add_argument('--output', type=Path, default=DESTINATION)
+    args = parser.parse_args()
     ET.register_namespace('', SVG_NS)
-    profile = build_profile_svg()
+    profile = build_profile_svg(load_steps_panel(args.steps_panel), args.fitness_panel)
     ET.indent(profile, space='  ')
-    destination = ASSETS / 'profile-monolith.svg'
-    destination.write_text(ET.tostring(profile, encoding='unicode') + '\n', encoding='utf-8')
-    print(f'Updated {destination.name}')
+    args.output.write_text(ET.tostring(profile, encoding='unicode') + '\n', encoding='utf-8')
+    print(f'Updated {args.output.name}')
