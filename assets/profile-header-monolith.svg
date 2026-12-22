@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 252" width="960" height="252" role="img" aria-labelledby="header-title header-description">
+  <title id="header-title">Edgar Bruney</title>
+  <desc id="header-description">Agentic AI Engineer, Cloud Architect, and Quantum Explorer, also known as BrUn3y.</desc>
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .cursor { animation: cursor-pulse 2.8s ease-in-out infinite; }
+    .scan { animation: scan-pass 8s ease-in-out infinite; }
+    .signal { animation: signal-pulse 4s ease-in-out infinite; }
+    @keyframes cursor-pulse {
+      0%, 100% { opacity: .95; }
+      50% { opacity: .3; }
+    }
+    @keyframes scan-pass {
+      0%, 15% { opacity: 0; transform: translateX(-95px); }
+      29% { opacity: .85; }
+      62%, 100% { opacity: 0; transform: translateX(355px); }
+    }
+    @keyframes signal-pulse {
+      0%, 100% { opacity: .45; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .scan, .signal { animation: none; }
+      .scan { display: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="scan-light">
+      <stop stop-color="#cfd8df" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#cfd8df" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#cfd8df" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 18V0h18" fill="none" stroke="#363d45" stroke-opacity=".48"/>
+    </pattern>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="4" height="10" fill="#68727c"/>
+    </pattern>
+    <clipPath id="diagram-frame">
+      <path d="M660 55H903L936 88V204H704L660 160Z"/>
+    </clipPath>
+  </defs>
+  <path d="M.5.5H934L959.5 26v225.5H.5Z" fill="#141618" stroke="#515964"/>
+  <path d="M1 1h933l25 25v10H1Z" fill="#101214"/>
+  <path d="M1 36h958M1 220h958" stroke="#424a53"/>
+  <path d="M22 36V7h175l11 11v18Z" fill="#1c2025" stroke="#515964"/>
+  <path d="M22 7h175" stroke="#e7ecf0" stroke-width="2"/>
+  <g stroke="#9ba6b0" fill="none" stroke-width="1.2">
+    <rect x="35" y="15" width="13" height="13"/>
+    <path d="m38 19 2 2-2 2m4 0h3M887 22h7m14-3v6m-3-3h6m14-3 6 6m0-6-6 6"/>
+  </g>
+  <g clip-path="url(#diagram-frame)">
+    <rect x="660" y="55" width="276" height="149" fill="#181c20"/>
+    <rect x="660" y="55" width="276" height="149" fill="url(#grid)"/>
+    <path d="M748 61v138M846 61v138M675 95h252M686 164h241" fill="none" stroke="#4c5661" stroke-opacity=".55" stroke-dasharray="2 5"/>
+    <path d="M705 75h174l29 29v75H757l-52-52Zm21 12 138 0 30 29v50H769l-43-43Z" fill="none" stroke="#505a65"/>
+    <path d="m670 68 88 88h158m-235-88 88 88m-103-53 82 82h174m-237-37 43 43h187" fill="none" stroke="#727d88" stroke-opacity=".64"/>
+    <path d="M766 114h45l14 14h59l-18 18H754Z" fill="url(#hatch)" opacity=".7"/>
+    <text x="790" y="117" class="mono" fill="#bac4ce" opacity=".43" font-size="47" font-weight="700" letter-spacing="-3">02</text>
+    <circle cx="907" cy="181" r="6" fill="none" stroke="#77838e"/>
+    <rect class="scan" x="643" y="55" width="70" height="149" fill="url(#scan-light)" opacity="0"/>
+  </g>
+  <path d="M660 55h243l33 33v116H704l-44-44Z" fill="none" stroke="#48535e"/>
+  <path d="M675 55h30m231 124v25h-25" fill="none" stroke="#87939e"/>
+  <g class="mono">
+    <text x="59" y="26" fill="#e1e8ee" font-size="12" letter-spacing="1.4">PROFILE.MD</text>
+    <path d="M36 79h14" stroke="#e7ecf0" stroke-width="3"/>
+    <text x="60" y="83" fill="#aeb9c4" font-size="12" letter-spacing="2.6">MONOLITH / SERIES 02</text>
+    <text x="33" y="146" fill="#ecf1f5" font-size="58" font-weight="700" letter-spacing="-3.4">Edgar Bruney<tspan class="cursor" dx="3">_</tspan></text>
+    <text x="37" y="186" fill="#c0c9d2" font-family="system-ui, -apple-system, sans-serif" font-size="22">Agentic AI Engineer · Cloud Architect · Quantum Explorer</text>
+    <circle class="signal" cx="25" cy="236.5" r="3.5" fill="#dfe7ef"/>
+    <text x="38" y="240" fill="#acb7c2" font-size="10" letter-spacing="1.6">@BRUN3Y / PUBLIC PROFILE</text>
+    <text x="935" y="240" text-anchor="end" fill="#acb7c2" font-size="10" letter-spacing="1.6">UTF-8</text>
+  </g>
+</svg>

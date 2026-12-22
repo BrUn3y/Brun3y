@@ -1,4 +1,4 @@
-![Edgar Bruney — Agentic AI Engineer, Cloud Architect, and Quantum Explorer](./assets/profile-header.svg)
+![Edgar Bruney — Agentic AI Engineer, Cloud Architect, and Quantum Explorer](./assets/profile-header-monolith.svg)
 
 ---
 
