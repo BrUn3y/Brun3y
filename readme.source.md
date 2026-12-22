@@ -138,12 +138,10 @@ I write on [Medium](https://medium.com/@brun3y) about AI agents, athletic perfor
 
 ---
 
-### Spotify Listening Log
-
 <div align="center">
-  <img src="./assets/spotify-log-header.svg" width="460" alt="Spotify Listening Log" /><br />
+  <img src="./assets/spotify-log-header.svg" width="100%" alt="Spotify Listening Log" /><br />
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=brun3y&amp;theme=spotify-embed&amp;mode=dark&amp;border_radius=0&amp;cover_image=true&amp;show_offline=false" width="460" alt="Spotify playback status, song, artist, and cover art" />
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=brun3y&amp;theme=spotify-embed&amp;mode=dark&amp;border_radius=0&amp;cover_image=true&amp;show_offline=false" width="100%" alt="Spotify playback status, song, artist, and cover art" />
   </a>
 </div>
 

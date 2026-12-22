@@ -33,8 +33,8 @@ const STACK = `<img src="./assets/tech-stack.svg" alt="Tech Stack" width="100%" 
 const STATS_WIDGETS = `<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BrUn3y&theme=github_dark" alt="GitHub stats" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=BrUn3y&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=30363D&ring=53B14F&fire=53B14F&currStreakLabel=E6EDF3" alt="GitHub streak" />`;
 
-const SPOTIFY = `<img src="./assets/spotify-log-header.svg" width="460" alt="Spotify Listening Log" /><br />
-<a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=brun3y&amp;theme=spotify-embed&amp;mode=dark&amp;border_radius=0&amp;cover_image=true&amp;show_offline=false" width="460" alt="Spotify playback status, song, artist, and cover art" /></a>`;
+const SPOTIFY = `<img src="./assets/spotify-log-header.svg" width="100%" alt="Spotify Listening Log" /><br />
+<a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=brun3y&amp;theme=spotify-embed&amp;mode=dark&amp;border_radius=0&amp;cover_image=true&amp;show_offline=false" width="100%" alt="Spotify playback status, song, artist, and cover art" /></a>`;
 
 const PROJECTS = `- **[IBM Bob Shell Harness](https://github.com/BrUn3y/IBM_Bob_Harness)** — Dockerized harness that runs IBM's Bob Shell headless in unrestricted mode and exposes it over a REST API.
 - **[Strava Agent](https://github.com/BrUn3y/Strava_Agent)** — Conversational BeeAI agent that analyzes athletic performance directly from the Strava API.
