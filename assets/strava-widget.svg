@@ -16,47 +16,47 @@
   <text x="800" y="123" font-size="15" fill="#b4bfca" font-weight="700">CALORIES</text>
   <text x="1000" y="123" font-size="15" fill="#b4bfca" font-weight="700">DISTANCE</text>
   <path d="M1 134h1198" stroke="#424a53"/>
-  <text x="24" y="158" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)"><tspan fill="#ff865a">[WORKOUT]</tspan> Entrenamiento con pesas a la hora d...</text>
-  <text x="24" y="176" font-size="15" fill="#b4bfca">Dec 21, 2026</text>
-  <text x="500" y="158" font-size="20" fill="#ecf1f5">1h 19m</text>
-  <text x="650" y="158" font-size="20" fill="#ecf1f5">130 bpm</text>
-  <text x="800" y="158" font-size="20" fill="#ecf1f5">663 kcal</text>
+  <text x="24" y="158" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)"><tspan fill="#ff865a">[WORKOUT]</tspan> Crossfit a la hora del almuerzo</text>
+  <text x="24" y="176" font-size="15" fill="#b4bfca">Dec 24, 2026</text>
+  <text x="500" y="158" font-size="20" fill="#ecf1f5">1h 10m</text>
+  <text x="650" y="158" font-size="20" fill="#ecf1f5">148 bpm</text>
+  <text x="800" y="158" font-size="20" fill="#ecf1f5">733 kcal</text>
   <text x="1000" y="158" font-size="20" fill="#ecf1f5">—</text>
   <path d="M1 191h1198" stroke="#424a53"/>
-  <text x="24" y="215" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)"><tspan fill="#ff865a">[WORKOUT]</tspan> Crossfit a la hora del almuerzo</text>
-  <text x="24" y="233" font-size="15" fill="#b4bfca">Dec 19, 2026</text>
-  <text x="500" y="215" font-size="20" fill="#ecf1f5">1h 1m</text>
-  <text x="650" y="215" font-size="20" fill="#ecf1f5">141 bpm</text>
-  <text x="800" y="215" font-size="20" fill="#ecf1f5">593 kcal</text>
+  <text x="24" y="215" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)"><tspan fill="#ff865a">[WORKOUT]</tspan> Entrenamiento con pesas a la hora d...</text>
+  <text x="24" y="233" font-size="15" fill="#b4bfca">Dec 21, 2026</text>
+  <text x="500" y="215" font-size="20" fill="#ecf1f5">1h 19m</text>
+  <text x="650" y="215" font-size="20" fill="#ecf1f5">130 bpm</text>
+  <text x="800" y="215" font-size="20" fill="#ecf1f5">663 kcal</text>
   <text x="1000" y="215" font-size="20" fill="#ecf1f5">—</text>
   <path d="M1 248h1198" stroke="#424a53"/>
-  <text x="24" y="272" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)"><tspan fill="#ff865a">[WORKOUT]</tspan> Entrenamiento con pesas a la hora d...</text>
-  <text x="24" y="290" font-size="15" fill="#b4bfca">Dec 18, 2026</text>
-  <text x="500" y="272" font-size="20" fill="#ecf1f5">52m 10s</text>
-  <text x="650" y="272" font-size="20" fill="#ecf1f5">111 bpm</text>
-  <text x="800" y="272" font-size="20" fill="#ecf1f5">301 kcal</text>
+  <text x="24" y="272" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)"><tspan fill="#ff865a">[WORKOUT]</tspan> Crossfit a la hora del almuerzo</text>
+  <text x="24" y="290" font-size="15" fill="#b4bfca">Dec 19, 2026</text>
+  <text x="500" y="272" font-size="20" fill="#ecf1f5">1h 1m</text>
+  <text x="650" y="272" font-size="20" fill="#ecf1f5">141 bpm</text>
+  <text x="800" y="272" font-size="20" fill="#ecf1f5">593 kcal</text>
   <text x="1000" y="272" font-size="20" fill="#ecf1f5">—</text>
   <path d="M1 305h1198" stroke="#424a53"/>
-  <text x="24" y="329" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)"><tspan fill="#ff865a">[WORKOUT]</tspan> Entrenamiento vespertino</text>
-  <text x="24" y="347" font-size="15" fill="#b4bfca">Dec 11, 2026</text>
-  <text x="500" y="329" font-size="20" fill="#ecf1f5">49m 25s</text>
-  <text x="650" y="329" font-size="20" fill="#ecf1f5">141 bpm</text>
-  <text x="800" y="329" font-size="20" fill="#ecf1f5">483 kcal</text>
+  <text x="24" y="329" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)"><tspan fill="#ff865a">[WORKOUT]</tspan> Entrenamiento con pesas a la hora d...</text>
+  <text x="24" y="347" font-size="15" fill="#b4bfca">Dec 18, 2026</text>
+  <text x="500" y="329" font-size="20" fill="#ecf1f5">52m 10s</text>
+  <text x="650" y="329" font-size="20" fill="#ecf1f5">111 bpm</text>
+  <text x="800" y="329" font-size="20" fill="#ecf1f5">301 kcal</text>
   <text x="1000" y="329" font-size="20" fill="#ecf1f5">—</text>
   <path d="M1 362h1198" stroke="#424a53"/>
-  <text x="24" y="386" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)"><tspan fill="#ff865a">[RUN]</tspan> Carrera por la mañana</text>
-  <text x="24" y="404" font-size="15" fill="#b4bfca">Dec 06, 2026</text>
-  <text x="500" y="386" font-size="20" fill="#ecf1f5">53m 6s</text>
-  <text x="650" y="386" font-size="20" fill="#ecf1f5">180 bpm</text>
-  <text x="800" y="386" font-size="20" fill="#ecf1f5">745 kcal</text>
-  <text x="1000" y="386" font-size="20" fill="#ecf1f5">10.18 km</text>
+  <text x="24" y="386" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)"><tspan fill="#ff865a">[WORKOUT]</tspan> Entrenamiento vespertino</text>
+  <text x="24" y="404" font-size="15" fill="#b4bfca">Dec 11, 2026</text>
+  <text x="500" y="386" font-size="20" fill="#ecf1f5">49m 25s</text>
+  <text x="650" y="386" font-size="20" fill="#ecf1f5">141 bpm</text>
+  <text x="800" y="386" font-size="20" fill="#ecf1f5">483 kcal</text>
+  <text x="1000" y="386" font-size="20" fill="#ecf1f5">—</text>
   <path d="M1 419h1198" stroke="#424a53"/>
-  <text x="24" y="443" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)"><tspan fill="#ff865a">[WORKOUT]</tspan> Entrenamiento a la hora del almuerzo</text>
-  <text x="24" y="461" font-size="15" fill="#b4bfca">Dec 05, 2026</text>
-  <text x="500" y="443" font-size="20" fill="#ecf1f5">56m 5s</text>
-  <text x="650" y="443" font-size="20" fill="#ecf1f5">142 bpm</text>
-  <text x="800" y="443" font-size="20" fill="#ecf1f5">547 kcal</text>
-  <text x="1000" y="443" font-size="20" fill="#ecf1f5">—</text>
+  <text x="24" y="443" font-size="15.5" font-weight="700" fill="#ecf1f5" clip-path="url(#activity-column)"><tspan fill="#ff865a">[RUN]</tspan> Carrera por la mañana</text>
+  <text x="24" y="461" font-size="15" fill="#b4bfca">Dec 06, 2026</text>
+  <text x="500" y="443" font-size="20" fill="#ecf1f5">53m 6s</text>
+  <text x="650" y="443" font-size="20" fill="#ecf1f5">180 bpm</text>
+  <text x="800" y="443" font-size="20" fill="#ecf1f5">745 kcal</text>
+  <text x="1000" y="443" font-size="20" fill="#ecf1f5">10.18 km</text>
   <path d="M1 481h1198" stroke="#424a53"/>
   <text x="24" y="502" font-size="13" fill="#b4bfca">06 ENTRIES</text>
   <text x="1180" y="502" font-size="13" fill="#b4bfca" text-anchor="end">SOURCE: STRAVA</text>
