@@ -182,35 +182,36 @@
       <path d="M24 170h1152" stroke="#424a53" />
       <path d="M24 126h1152" stroke="#424a53" />
       <path d="M24 82h1152" stroke="#424a53" />
-      <rect x="60" y="105" width="44" height="65" fill="#8ab4f8" />
-      <text x="82" y="98" font-size="13" fill="#8ab4f8" text-anchor="middle">18,229</text>
-      <text x="82" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/18</text>
-      <rect x="175" y="102" width="44" height="68" fill="#8ab4f8" />
-      <text x="197" y="95" font-size="13" fill="#8ab4f8" text-anchor="middle">19,043</text>
-      <text x="197" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/19</text>
-      <rect x="290" y="116" width="44" height="54" fill="#8ab4f8" />
-      <text x="312" y="109" font-size="13" fill="#8ab4f8" text-anchor="middle">15,370</text>
-      <text x="312" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/20</text>
-      <rect x="405" y="105" width="44" height="65" fill="#8ab4f8" />
-      <text x="427" y="98" font-size="13" fill="#8ab4f8" text-anchor="middle">18,419</text>
-      <text x="427" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/21</text>
-      <rect x="520" y="134" width="44" height="36" fill="#8ab4f8" />
-      <text x="542" y="127" font-size="13" fill="#8ab4f8" text-anchor="middle">10,199</text>
-      <text x="542" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/22</text>
-      <rect x="635" y="149" width="44" height="21" fill="#8ab4f8" />
-      <text x="657" y="142" font-size="13" fill="#8ab4f8" text-anchor="middle">5,992</text>
-      <text x="657" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/23</text>
-      <rect x="750" y="100" width="44" height="70" fill="#8ab4f8" />
-      <text x="772" y="93" font-size="13" fill="#8ab4f8" text-anchor="middle">19,772</text>
-      <text x="772" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/24</text>
-      <rect x="865" y="117" width="44" height="53" fill="#8ab4f8" />
-      <text x="887" y="110" font-size="13" fill="#8ab4f8" text-anchor="middle">14,839</text>
-      <text x="887" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/25</text>
-      <rect x="980" y="82" width="44" height="88" fill="#8ab4f8" class="monolith-peak-steps" />
-      <text x="1002" y="75" font-size="13" fill="#8ab4f8" text-anchor="middle">24,607</text>
-      <text x="1002" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/26</text>
-      <text x="1117" y="162" font-size="13" fill="#b4bfca" text-anchor="middle">—</text>
-      <text x="1117" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/27</text>
+      <rect x="60" y="104" width="44" height="66" fill="#8ab4f8" />
+      <text x="82" y="97" font-size="13" fill="#8ab4f8" text-anchor="middle">20,607</text>
+      <text x="82" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/19</text>
+      <rect x="175" y="121" width="44" height="49" fill="#8ab4f8" />
+      <text x="197" y="114" font-size="13" fill="#8ab4f8" text-anchor="middle">15,370</text>
+      <text x="197" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/20</text>
+      <rect x="290" y="108" width="44" height="62" fill="#8ab4f8" />
+      <text x="312" y="101" font-size="13" fill="#8ab4f8" text-anchor="middle">19,520</text>
+      <text x="312" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/21</text>
+      <rect x="405" y="138" width="44" height="32" fill="#8ab4f8" />
+      <text x="427" y="131" font-size="13" fill="#8ab4f8" text-anchor="middle">10,230</text>
+      <text x="427" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/22</text>
+      <rect x="520" y="151" width="44" height="19" fill="#8ab4f8" />
+      <text x="542" y="144" font-size="13" fill="#8ab4f8" text-anchor="middle">5,992</text>
+      <text x="542" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/23</text>
+      <rect x="635" y="103" width="44" height="67" fill="#8ab4f8" />
+      <text x="657" y="96" font-size="13" fill="#8ab4f8" text-anchor="middle">21,105</text>
+      <text x="657" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/24</text>
+      <rect x="750" y="121" width="44" height="49" fill="#8ab4f8" />
+      <text x="772" y="114" font-size="13" fill="#8ab4f8" text-anchor="middle">15,424</text>
+      <text x="772" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/25</text>
+      <rect x="865" y="82" width="44" height="88" fill="#8ab4f8" class="monolith-peak-steps" />
+      <text x="887" y="75" font-size="13" fill="#8ab4f8" text-anchor="middle">27,349</text>
+      <text x="887" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/26</text>
+      <rect x="980" y="116" width="44" height="54" fill="#8ab4f8" />
+      <text x="1002" y="109" font-size="13" fill="#8ab4f8" text-anchor="middle">17,040</text>
+      <text x="1002" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/27</text>
+      <rect x="1095" y="136" width="44" height="34" fill="#8ab4f8" />
+      <text x="1117" y="129" font-size="13" fill="#8ab4f8" text-anchor="middle">10,636</text>
+      <text x="1117" y="191" font-size="13" fill="#b4bfca" text-anchor="middle">12/28</text>
     </g>
   </svg>
   <svg width="381" height="326" viewBox="0 0 400 342" role="img" aria-label="5K Personal Records. Data from Strava." font-family="ui-monospace, Menlo, Consolas, monospace" x="16" y="1056">
